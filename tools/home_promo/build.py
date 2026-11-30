@@ -77,14 +77,14 @@ def render(lang, c):
 <figcaption>{e(q["feedLabel"])}</figcaption>
 </figure>
 </section>
+<section aria-labelledby="promo-steps-title" class="promo-steps">
+<h2 id="promo-steps-title">{e(s["title"])}</h2>
+<ol class="step-list">{steps}</ol>
+</section>
 <section aria-labelledby="promo-personas-title" class="promo-personas">
 <h2 id="promo-personas-title">{e(p["title"])}</h2>
 <div class="persona-grid">{personas}</div>
 <p class="promo-footnote">{e(p["note"])}</p>
-</section>
-<section aria-labelledby="promo-steps-title" class="promo-steps">
-<h2 id="promo-steps-title">{e(s["title"])}</h2>
-<ol class="step-list">{steps}</ol>
 </section>
 <section aria-labelledby="promo-cta-title" class="promo-cta">
 <h2 id="promo-cta-title">{e(cta["title"])}</h2>
