@@ -88,19 +88,13 @@
       "note": "Neierobežotam trauksmes signālu skaitam no finanšu lietotnēm un Telegram nepieciešams Pro plāns. Trauksmes signāli par zvaniem darbojas, kad NotiCatcher ir iestatīta kā zvanītāja identifikācijas un surogātzvanu noteikšanas lietotne."
     },
     "steps": {
-      "title": "Sāc ar trim soļiem",
+      "title": "Tas arī viss!",
       "items": [
         {
-          "title": "Izvēlies atslēgvārdus",
-          "body": "Pievieno vārdus, kuriem jāizraisa trauksme, un vārdus, kurus ignorēt."
+          "title": "Pievieno atslēgvārdu"
         },
         {
-          "title": "Izvēlies, kam sekot",
-          "body": "Lietotņu paziņojumiem, īsziņām, ienākošajiem zvaniem vai visiem trim."
-        },
-        {
-          "title": "Atskan arī klusuma režīmā",
-          "body": "Trauksmes signāls vai vibrācija atkārtojas, līdz to apturi. Pauze starp brīdinājumiem neļauj vienam un tam pašam paziņojumam izraisīt trauksmi atkal un atkal."
+          "title": "Sadzirdi skaļu trauksmes signālu"
         }
       ]
     },

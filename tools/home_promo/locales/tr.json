@@ -88,19 +88,13 @@
       "note": "Finans uygulamaları ve Telegram'dan sınırsız alarm almak için Pro planı gerekir. Arama alarmları, NotiCatcher'ı arayan kimliği ve spam uygulaması olarak ayarladıktan sonra çalışır."
     },
     "steps": {
-      "title": "Üç adımda hazır",
+      "title": "İşte bu kadar",
       "items": [
         {
-          "title": "Anahtar kelimelerinizi seçin",
-          "body": "Alarmı çaldıracak kelimeleri ve yok sayılacak kelimeleri ekleyin."
+          "title": "Anahtar kelimenizi ekleyin"
         },
         {
-          "title": "Nelerin takip edileceğini seçin",
-          "body": "Uygulama bildirimleri, kısa mesajlar, gelen aramalar veya üçü birden."
-        },
-        {
-          "title": "Sessizde bile haberiniz olsun",
-          "body": "Siz durdurana kadar tekrarlayan alarm veya titreşimle haber verir. Bekleme süresi, aynı bildirimin tekrar tekrar çalmasını önler."
+          "title": "Yüksek sesli alarmla uyarılın"
         }
       ]
     },

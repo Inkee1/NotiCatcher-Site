@@ -88,19 +88,13 @@
       "note": "Para tener alarmas ilimitadas de aplicaciones financieras y Telegram necesitas el plan Pro. Las alarmas de llamadas funcionan cuando configuras NotiCatcher como aplicación de identificación de llamadas y spam."
     },
     "steps": {
-      "title": "Listo en tres pasos",
+      "title": "Así de fácil",
       "items": [
         {
-          "title": "Elige tus palabras clave",
-          "body": "Añade las palabras que deben activar la alarma y las que quieres ignorar."
+          "title": "Añade una palabra clave"
         },
         {
-          "title": "Elige dónde detectar",
-          "body": "Notificaciones de aplicaciones, mensajes de texto, llamadas entrantes o las tres opciones."
-        },
-        {
-          "title": "Suena incluso en silencio",
-          "body": "Una alarma o vibración que se repite hasta que la pares. El intervalo de espera evita que una misma alerta suene una y otra vez."
+          "title": "Recibe una alarma potente"
         }
       ]
     },

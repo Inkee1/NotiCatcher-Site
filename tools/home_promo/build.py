@@ -61,7 +61,8 @@ def render(lang, c):
         f'<span class="pn__text">{note_text(it)}</span></div></article>'
         for i, it in enumerate(p["items"])
     )
-    steps = "".join(f'<li><h3>{e(it["title"])}</h3><p>{e(it["body"])}</p></li>' for it in s["items"])
+    # Two short commands ("Add a keyword", "Get a powerful alarm"): the point is how little there is to do.
+    steps = "".join(f'<li><span class="step__text">{e(it["title"])}</span></li>' for it in s["items"])
     dir_attr = ' dir="rtl"' if lang in RTL else ""
 
     return f"""{START}

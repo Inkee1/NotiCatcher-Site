@@ -88,19 +88,13 @@
       "note": "Voor onbeperkte alarmen van financiële apps en Telegram heb je Pro nodig. Alarmen voor oproepen werken zodra je NotiCatcher instelt als je app voor beller-ID en spam."
     },
     "steps": {
-      "title": "Klaar in drie stappen",
+      "title": "Zo simpel is het",
       "items": [
         {
-          "title": "Kies je trefwoorden",
-          "body": "Voeg woorden toe die een alarm moeten laten afgaan en woorden die je wilt negeren."
+          "title": "Voeg een trefwoord toe"
         },
         {
-          "title": "Kies wat je wilt volgen",
-          "body": "Appmeldingen, sms'jes, inkomende oproepen of alle drie."
-        },
-        {
-          "title": "Hoor het, ook op stil",
-          "body": "Een alarm of trilling herhaalt zich tot je het stopt. Met een wachttijd voorkom je dat dezelfde melding steeds opnieuw een alarm laat afgaan."
+          "title": "Hoor een luid alarm"
         }
       ]
     },

@@ -88,19 +88,13 @@
       "note": "Du trenger Pro-abonnementet for ubegrensede alarmer fra finansapper og Telegram. Alarmer for anrop fungerer når du har valgt NotiCatcher som app for anrops-ID og spam."
     },
     "steps": {
-      "title": "Kom i gang med tre steg",
+      "title": "Så enkelt er det",
       "items": [
         {
-          "title": "Velg nøkkelord",
-          "body": "Legg til ordene som skal utløse alarmen, og ordene som skal ignoreres."
+          "title": "Legg til et nøkkelord"
         },
         {
-          "title": "Velg hva appen skal fange opp",
-          "body": "Appvarsler, tekstmeldinger, innkommende anrop eller alle tre."
-        },
-        {
-          "title": "Det ringer, selv på lydløs",
-          "body": "En alarm eller vibrasjon gjentas til du stopper den. Med en ventetid mellom alarmene unngår du at samme varsel ringer om og om igjen."
+          "title": "Få en kraftig alarm"
         }
       ]
     },

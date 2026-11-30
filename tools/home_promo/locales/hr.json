@@ -88,19 +88,13 @@
       "note": "Za neograničene alarme iz financijskih aplikacija i Telegrama potreban je paket Pro. Alarmi za pozive rade nakon što NotiCatcher postaviš kao aplikaciju za identifikaciju pozivatelja i neželjene pozive."
     },
     "steps": {
-      "title": "Tri koraka i spremno",
+      "title": "I to je to",
       "items": [
         {
-          "title": "Odaberi ključne riječi",
-          "body": "Dodaj riječi koje trebaju pokrenuti alarm i one koje želiš zanemariti."
+          "title": "Dodaj ključnu riječ"
         },
         {
-          "title": "Odaberi što pratiti",
-          "body": "Obavijesti aplikacija, tekstualne poruke, dolazne pozive ili sve troje."
-        },
-        {
-          "title": "Zvoni i kad je mobitel utišan",
-          "body": "Alarm ili vibracija ponavljaju se dok ih ne zaustaviš. Razmak između alarma sprječava da ista obavijest zvoni iznova i iznova."
+          "title": "Neka alarm glasno zazvoni"
         }
       ]
     },

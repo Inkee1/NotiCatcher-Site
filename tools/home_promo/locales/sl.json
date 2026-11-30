@@ -88,19 +88,13 @@
       "note": "Za neomejeno število alarmov iz finančnih aplikacij in Telegrama potrebuješ paket Pro. Alarmi za klice delujejo, ko NotiCatcher nastaviš kot aplikacijo za prepoznavanje klicateljev in neželenih klicev."
     },
     "steps": {
-      "title": "Trije koraki in že deluje",
+      "title": "Tako preprosto je",
       "items": [
         {
-          "title": "Izberi ključne besede",
-          "body": "Dodaj besede, ki naj sprožijo alarm, in tiste, ki naj jih aplikacija prezre."
+          "title": "Dodaj ključno besedo"
         },
         {
-          "title": "Izberi, kaj naj spremlja",
-          "body": "Obvestila aplikacij, besedilna sporočila, dohodne klice ali vse troje."
-        },
-        {
-          "title": "Zazvoni tudi na tiho",
-          "body": "Alarm ali vibriranje se ponavlja, dokler ga ne ustaviš. Z nastavljivim premorom preprečiš, da bi isto opozorilo sprožalo alarm znova in znova."
+          "title": "Prejmi glasno opozorilo"
         }
       ]
     },

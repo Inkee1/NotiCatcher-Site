@@ -88,19 +88,13 @@
       "note": "Ubegrænsede alarmer fra finansapps og Telegram kræver Pro. Alarmer ved opkald virker, når du har indstillet NotiCatcher som din app til opkalds-id og spam."
     },
     "steps": {
-      "title": "Kom i gang på tre trin",
+      "title": "Så nemt er det",
       "items": [
         {
-          "title": "Vælg dine nøgleord",
-          "body": "Tilføj de ord, der skal udløse alarmen, og dem, der skal ignoreres."
+          "title": "Tilføj et nøgleord"
         },
         {
-          "title": "Vælg, hvor der skal lyttes",
-          "body": "Appnotifikationer, sms'er, indgående opkald eller alle tre."
-        },
-        {
-          "title": "Det ringer, selv på lydløs",
-          "body": "En alarm eller vibration gentages, indtil du stopper den. En pause mellem alarmerne forhindrer, at den samme besked får alarmen til at ringe igen og igen."
+          "title": "Hør alarmen ringe højt"
         }
       ]
     },

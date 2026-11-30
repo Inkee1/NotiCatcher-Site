@@ -88,19 +88,13 @@
       "note": "Na neobmedzené alarmy z finančných aplikácií a Telegramu potrebujete plán Pro. Alarmy pri hovoroch fungujú po nastavení NotiCatcher ako aplikácie na identifikáciu volajúceho a ochranu pred spamom."
     },
     "steps": {
-      "title": "Stačia tri kroky",
+      "title": "To je celé",
       "items": [
         {
-          "title": "Vyberte kľúčové slová",
-          "body": "Pridajte slová, ktoré majú spustiť alarm, aj tie, ktoré sa majú ignorovať."
+          "title": "Pridajte kľúčové slovo"
         },
         {
-          "title": "Vyberte, čo sledovať",
-          "body": "Upozornenia aplikácií, textové správy, prichádzajúce hovory alebo všetky tri možnosti."
-        },
-        {
-          "title": "Ozve sa aj v tichom režime",
-          "body": "Alarm alebo vibrácie sa opakujú, kým ich nezastavíte. Časový odstup zabráni tomu, aby to isté upozornenie spúšťalo alarm stále dookola."
+          "title": "Nechajte zaznieť hlasný alarm"
         }
       ]
     },

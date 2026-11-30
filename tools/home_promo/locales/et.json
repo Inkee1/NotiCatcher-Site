@@ -88,19 +88,13 @@
       "note": "Finantsäppide ja Telegrami piiramatute alarmide jaoks on vaja Pro paketti. Kõnealarmid toimivad siis, kui määrad NotiCatcheri helistaja tuvastamise ja rämpskõnede rakenduseks."
     },
     "steps": {
-      "title": "Kolm sammu ja valmis",
+      "title": "Nii lihtne see ongi",
       "items": [
         {
-          "title": "Vali märksõnad",
-          "body": "Lisa sõnad, mis peaksid alarmi käivitama, ja sõnad, mida eirata."
+          "title": "Lisa märksõna"
         },
         {
-          "title": "Vali, mida jälgida",
-          "body": "Äppide teavitusi, tekstsõnumeid, sissetulevaid kõnesid või kõiki kolme."
-        },
-        {
-          "title": "Heliseb ka hääletul telefonil",
-          "body": "Alarm või värin kordub, kuni selle peatad. Ooteaeg hoiab ära sama teavituse peale üha uuesti helisemise."
+          "title": "Lase alarmil valjult kõlada"
         }
       ]
     },

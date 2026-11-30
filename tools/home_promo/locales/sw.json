@@ -88,19 +88,13 @@
       "note": "Ili kupata kengele bila kikomo kutoka programu za fedha na Telegram, unahitaji mpango wa Pro. Kengele za simu hufanya kazi baada ya kuweka NotiCatcher kuwa programu yako ya kutambua wanaopiga na simu taka."
     },
     "steps": {
-      "title": "Hatua tatu tu",
+      "title": "Ni hivyo tu",
       "items": [
         {
-          "title": "Chagua maneno yako",
-          "body": "Ongeza maneno yatakayowasha kengele na yale ya kupuuzwa."
+          "title": "Ongeza neno kuu"
         },
         {
-          "title": "Chagua pa kufuatilia",
-          "body": "Arifa za programu, ujumbe mfupi, simu zinazoingia, au vyote vitatu."
-        },
-        {
-          "title": "Inalia hata simu ikiwa kimya",
-          "body": "Kengele au mtetemo hujirudia hadi uuzime. Muda wa kusubiri kati ya kengele huzuia arifa ileile kulia tena na tena."
+          "title": "Sikia mlio mkubwa"
         }
       ]
     },

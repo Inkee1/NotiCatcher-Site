@@ -109,19 +109,13 @@
       "note": "Unlimited alarms from financial apps and Telegram need the Pro plan. Caller alarms work after you set NotiCatcher as your caller ID and spam app."
     },
     "steps": {
-      "title": "Set up in three steps",
+      "title": "That's all it takes",
       "items": [
         {
-          "title": "Choose your keywords",
-          "body": "Add the words that should ring, and the words to ignore."
+          "title": "Add a keyword"
         },
         {
-          "title": "Pick where to listen",
-          "body": "App notifications, text messages, incoming calls, or all three."
-        },
-        {
-          "title": "It rings, even on silent",
-          "body": "A repeating alarm or vibration until you stop it. Cool time keeps the same alert from ringing over and over."
+          "title": "Get a powerful alarm"
         }
       ]
     },
@@ -242,19 +236,13 @@
       "note": "금융 앱·텔레그램 알람을 제한 없이 받으려면 Pro 요금제가 필요해요. 전화 알람은 NotiCatcher를 발신자 번호 및 스팸 앱으로 설정하면 동작해요."
     },
     "steps": {
-      "title": "설정은 세 단계면 끝",
+      "title": "사용법은 이게 전부예요",
       "items": [
         {
-          "title": "키워드를 정해요",
-          "body": "울리게 할 단어와 무시할 단어를 적어 두세요."
+          "title": "키워드를 등록하세요"
         },
         {
-          "title": "감지할 곳을 골라요",
-          "body": "앱 알림, 문자, 걸려 온 전화 중에서 고를 수 있어요."
-        },
-        {
-          "title": "무음이어도 울려요",
-          "body": "끌 때까지 반복하는 알람이나 진동으로 알려 줘요. 쿨타임을 두면 같은 알림이 계속 울리지 않아요."
+          "title": "강력 알람을 받으세요"
         }
       ]
     },

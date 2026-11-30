@@ -88,19 +88,13 @@
       "note": "Finanssisovellusten ja Telegramin rajattomat hälytykset vaativat Pro-tilauksen. Puheluhälytykset toimivat, kun asetat NotiCatcherin sovellukseksi, joka tunnistaa soittajat ja häiriöpuhelut."
     },
     "steps": {
-      "title": "Kolme vaihetta, ja valmista",
+      "title": "Näin helppoa se on",
       "items": [
         {
-          "title": "Valitse avainsanat",
-          "body": "Lisää sanat, joista haluat hälytyksen, ja sanat, jotka haluat ohittaa."
+          "title": "Lisää avainsana"
         },
         {
-          "title": "Valitse, mitä seurataan",
-          "body": "Sovellusten ilmoituksia, tekstiviestejä, saapuvia puheluita tai kaikkia kolmea."
-        },
-        {
-          "title": "Hälyttää myös äänettömällä",
-          "body": "Hälytysääni tai värinä toistuu, kunnes pysäytät sen. Taukoaika estää samaa ilmoitusta hälyttämästä yhä uudelleen."
+          "title": "Anna puhelimen hälyttää kuuluvasti"
         }
       ]
     },

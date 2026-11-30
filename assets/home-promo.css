@@ -283,35 +283,117 @@
 
 /* ---------- Steps ---------- */
 
+/* Two big commands joined by an arrow: "Add a keyword → Get a powerful alarm". */
+.promo-steps {
+  --step-gap: clamp(3rem, 2rem + 3vw, 4.5rem);
+  text-align: center;
+}
+
+.promo-steps > h2 {
+  max-width: 36rem;
+  margin-inline: auto;
+}
+
 .step-list {
   list-style: none;
   counter-reset: step;
   margin-top: 2.5rem;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
-  gap: 2rem clamp(1.5rem, 1rem + 2vw, 3rem);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--step-gap);
 }
 
 .step-list li {
   counter-increment: step;
-  display: grid;
-  gap: 0.5rem;
-  align-content: start;
+  position: relative;
+  flex: 0 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding-block: 0.875rem;
+  padding-inline: 0.875rem 1.6rem;
+  border-radius: 2.5rem;
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid var(--line);
+  text-align: start;
 }
 
 .step-list li::before {
   content: counter(step);
+  flex: none;
   display: grid;
   place-items: center;
   width: 2.75rem;
   height: 2.75rem;
-  margin-bottom: 0.5rem;
   border-radius: 50%;
-  font-size: 1.15rem;
+  font-size: 1.1rem;
   font-weight: 800;
   color: #fff;
+  background: rgba(148, 163, 184, 0.16);
+}
+
+.step__text {
+  font-size: clamp(1.2rem, 0.95rem + 1vw, 1.65rem);
+  font-weight: 800;
+  line-height: 1.25;
+  color: #fff;
+  overflow-wrap: break-word;
+}
+
+/* The result is the step that matters: it gets the ringing-notification look. */
+.step-list li:last-child {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.3), rgba(236, 72, 153, 0.26));
+  border-color: rgba(244, 114, 182, 0.55);
+  box-shadow: 0 0 0 6px var(--ring-soft), 0 18px 40px -16px rgba(236, 72, 153, 0.55);
+}
+
+.step-list li:last-child::before {
   background: linear-gradient(135deg, var(--primary), var(--secondary));
-  box-shadow: 0 8px 20px -6px rgba(99, 102, 241, 0.6);
+}
+
+/* Arrow in the gap between the commands. */
+.step-list li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  inset-inline-start: calc(100% + var(--step-gap) / 2);
+  width: 1.5rem;
+  height: 1.5rem;
+  translate: -50% -50%;
+  background: currentColor;
+  color: #a5b4fc;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h15M13 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h15M13 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.step-list:dir(rtl) li:not(:last-child)::after {
+  translate: 50% -50%;
+  rotate: 180deg;
+}
+
+@media (max-width: 768px) {
+  .step-list {
+    flex-direction: column;
+    --step-gap: 2.75rem;
+  }
+
+  .step-list li {
+    max-width: 100%;
+  }
+
+  .step-list li:not(:last-child)::after,
+  .step-list:dir(rtl) li:not(:last-child)::after {
+    top: calc(100% + var(--step-gap) / 2);
+    inset-inline-start: 50%;
+    translate: -50% -50%;
+    rotate: 90deg;
+  }
+
+  .step-list:dir(rtl) li:not(:last-child)::after {
+    translate: 50% -50%;
+  }
 }
 
 /* ---------- Closing call to action ---------- */

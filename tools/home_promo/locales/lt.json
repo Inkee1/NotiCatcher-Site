@@ -88,19 +88,13 @@
       "note": "Neribotiems signalams iš finansinių programėlių ir Telegram reikia Pro plano. Skambučių signalai veikia, kai NotiCatcher nustatote kaip skambintojo atpažinimo ir šlamšto blokavimo programėlę."
     },
     "steps": {
-      "title": "Pradėkite trimis žingsniais",
+      "title": "Tiek ir tereikia",
       "items": [
         {
-          "title": "Pasirinkite raktažodžius",
-          "body": "Įrašykite žodžius, kurie turėtų įjungti signalą, ir tuos, kuriuos norite ignoruoti."
+          "title": "Įrašykite raktažodį"
         },
         {
-          "title": "Pasirinkite, ką tikrinti",
-          "body": "Programėlių pranešimus, teksto žinutes, įeinančius skambučius arba visus tris."
-        },
-        {
-          "title": "Suskamba net begarsiu režimu",
-          "body": "Garsinis signalas arba vibracija kartojasi, kol sustabdote. Nustačius pertrauką tarp signalų, tas pats pranešimas neskambės vėl ir vėl."
+          "title": "Išgirskite garsų signalą"
         }
       ]
     },

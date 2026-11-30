@@ -88,19 +88,13 @@
       "note": "Für unbegrenzte Alarme aus Finanz-Apps und Telegram brauchst du den Pro-Tarif. Alarme bei Anrufen funktionieren, sobald du NotiCatcher als App für Anruferkennung und Spamschutz festgelegt hast."
     },
     "steps": {
-      "title": "In drei Schritten startklar",
+      "title": "So einfach geht’s",
       "items": [
         {
-          "title": "Stichwörter festlegen",
-          "body": "Trage die Wörter ein, die einen Alarm auslösen sollen, und die Wörter, die ignoriert werden sollen."
+          "title": "Trag dein Stichwort ein"
         },
         {
-          "title": "Quellen auswählen",
-          "body": "App-Benachrichtigungen, Textnachrichten, eingehende Anrufe oder alle drei."
-        },
-        {
-          "title": "Klingelt auch auf lautlos",
-          "body": "Dein Handy klingelt oder vibriert wiederholt, bis du den Alarm stoppst. Eine Pause zwischen den Alarmen verhindert, dass dieselbe Meldung immer wieder klingelt."
+          "title": "Lass es laut klingeln"
         }
       ]
     },

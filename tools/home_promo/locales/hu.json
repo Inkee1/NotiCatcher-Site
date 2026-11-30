@@ -88,19 +88,13 @@
       "note": "A pénzügyi appokból és a Telegramból érkező korlátlan riasztásokhoz Pro csomag szükséges. A hívásriasztásokhoz állítsd be a NotiCatchert hívóazonosító és spamszűrő alkalmazásként."
     },
     "steps": {
-      "title": "Három lépés, és kész",
+      "title": "Ennyi az egész",
       "items": [
         {
-          "title": "Add meg a kulcsszavaidat",
-          "body": "Írd be, mely szavakra szólaljon meg a riasztás, és melyeket hagyja figyelmen kívül."
+          "title": "Írj be egy kulcsszót"
         },
         {
-          "title": "Válaszd ki, mit figyeljen",
-          "body": "Appértesítéseket, szöveges üzeneteket, bejövő hívásokat vagy mindhármat."
-        },
-        {
-          "title": "Néma módban is jelez",
-          "body": "Ismétlődő hanggal vagy rezgéssel jelez, amíg le nem állítod. A várakozási idővel elkerülheted, hogy ugyanaz az értesítés újra meg újra riasszon."
+          "title": "Kapj hangos riasztást"
         }
       ]
     },

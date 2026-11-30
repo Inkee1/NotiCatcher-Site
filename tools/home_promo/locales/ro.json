@@ -88,19 +88,13 @@
       "note": "Pentru alarme nelimitate de la aplicații financiare și Telegram, ai nevoie de planul Pro. Alarmele pentru apeluri funcționează după ce setezi NotiCatcher ca aplicație pentru identificarea apelantului și a apelurilor spam."
     },
     "steps": {
-      "title": "Totul e gata în trei pași",
+      "title": "Atât ai de făcut",
       "items": [
         {
-          "title": "Alege cuvintele-cheie",
-          "body": "Adaugă cuvintele care declanșează alarma și cuvintele de ignorat."
+          "title": "Adaugă un cuvânt-cheie"
         },
         {
-          "title": "Alege ce să urmărească",
-          "body": "Notificări din aplicații, mesaje text, apeluri primite sau toate trei."
-        },
-        {
-          "title": "Sună chiar și pe silențios",
-          "body": "O alarmă sau o vibrație se repetă până o oprești. Intervalul de pauză împiedică aceeași alertă să sune iar și iar."
+          "title": "Lasă alarma să răsune"
         }
       ]
     },

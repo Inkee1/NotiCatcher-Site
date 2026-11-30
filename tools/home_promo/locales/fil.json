@@ -88,19 +88,13 @@
       "note": "Kailangan ang Pro plan para sa walang limitasyong alarm mula sa mga financial app at Telegram. Para gumana ang alarm sa tawag, itakda ang NotiCatcher bilang caller ID at spam app mo."
     },
     "steps": {
-      "title": "Tatlong hakbang lang",
+      "title": "Ganito lang kadali",
       "items": [
         {
-          "title": "Piliin ang mga keyword mo",
-          "body": "Ilagay ang mga salitang dapat magpatunog ng alarm at ang mga salitang babalewalain."
+          "title": "Maglagay ng keyword"
         },
         {
-          "title": "Piliin kung saan mag-aabang",
-          "body": "Mga notification ng app, text message, papasok na tawag, o lahat ng tatlo."
-        },
-        {
-          "title": "Tutunog kahit naka-silent",
-          "body": "Paulit-ulit na alarm o pag-vibrate hanggang ihinto mo. Magtakda ng pagitan para hindi sunod-sunod na tumunog ang parehong alerto."
+          "title": "Magpa-alarm nang malakas"
         }
       ]
     },

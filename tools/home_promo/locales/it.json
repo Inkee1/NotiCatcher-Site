@@ -88,19 +88,13 @@
       "note": "Per ricevere avvisi sonori illimitati dalle app finanziarie e da Telegram serve il piano Pro. Gli avvisi per le chiamate funzionano dopo aver impostato NotiCatcher come app per l’identificazione delle chiamate e lo spam."
     },
     "steps": {
-      "title": "Bastano tre passaggi",
+      "title": "È tutto qui",
       "items": [
         {
-          "title": "Scegli le parole chiave",
-          "body": "Aggiungi le parole che devono far suonare l’avviso e quelle da ignorare."
+          "title": "Aggiungi una parola chiave"
         },
         {
-          "title": "Scegli cosa controllare",
-          "body": "Notifiche delle app, messaggi di testo, chiamate in arrivo o tutte e tre."
-        },
-        {
-          "title": "Suona anche in silenzioso",
-          "body": "Il telefono continua a suonare o a vibrare finché non lo fermi. Imposta un intervallo di pausa per evitare che lo stesso avviso suoni di continuo."
+          "title": "Ricevi un avviso squillante"
         }
       ]
     },

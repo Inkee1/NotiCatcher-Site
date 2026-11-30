@@ -88,19 +88,13 @@
       "note": "För obegränsat med larm från finansappar och Telegram behöver du Pro. Larm för inkommande samtal fungerar när du har valt NotiCatcher som app för att identifiera uppringare och skräpsamtal."
     },
     "steps": {
-      "title": "Kom igång i tre steg",
+      "title": "Så enkelt är det",
       "items": [
         {
-          "title": "Välj dina nyckelord",
-          "body": "Lägg till orden som ska utlösa larm och orden som ska ignoreras."
+          "title": "Lägg till ett nyckelord"
         },
         {
-          "title": "Välj vad appen ska lyssna efter",
-          "body": "Appnotiser, sms, inkommande samtal eller alla tre."
-        },
-        {
-          "title": "Det hörs, även på ljudlöst",
-          "body": "Ett larm eller en vibration upprepas tills du stoppar det. En inställbar paus hindrar samma notis från att utlösa larm om och om igen."
+          "title": "Få larm som hörs"
         }
       ]
     },

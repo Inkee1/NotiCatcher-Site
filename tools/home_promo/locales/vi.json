@@ -88,19 +88,13 @@
       "note": "Bạn cần gói Pro để nhận cảnh báo không giới hạn từ các ứng dụng tài chính và Telegram. Để dùng cảnh báo cuộc gọi, hãy đặt NotiCatcher làm ứng dụng nhận diện người gọi và cuộc gọi rác."
     },
     "steps": {
-      "title": "Cài xong trong ba bước",
+      "title": "Đơn giản vậy thôi",
       "items": [
         {
-          "title": "Chọn từ khóa",
-          "body": "Thêm những từ cần reo báo và những từ muốn bỏ qua."
+          "title": "Thêm từ khóa"
         },
         {
-          "title": "Chọn nơi cần theo dõi",
-          "body": "Thông báo ứng dụng, tin nhắn, cuộc gọi đến hoặc cả ba."
-        },
-        {
-          "title": "Để im lặng vẫn reo",
-          "body": "Điện thoại sẽ tiếp tục reo hoặc rung cho đến khi bạn tắt cảnh báo. Khoảng nghỉ giúp cùng một thông báo không reo liên tục."
+          "title": "Nghe chuông reo vang"
         }
       ]
     },

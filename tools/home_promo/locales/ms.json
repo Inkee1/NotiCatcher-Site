@@ -88,19 +88,13 @@
       "note": "Pelan Pro diperlukan untuk penggera tanpa had daripada aplikasi kewangan dan Telegram. Penggera panggilan berfungsi selepas anda menetapkan NotiCatcher sebagai aplikasi pengecaman pemanggil dan spam."
     },
     "steps": {
-      "title": "Tiga langkah, siap",
+      "title": "Semudah itu",
       "items": [
         {
-          "title": "Pilih kata kunci",
-          "body": "Tambah perkataan yang patut mencetuskan penggera dan perkataan yang mahu diabaikan."
+          "title": "Tambah kata kunci"
         },
         {
-          "title": "Pilih sumber makluman",
-          "body": "Notifikasi aplikasi, mesej teks, panggilan masuk atau ketiga-tiganya."
-        },
-        {
-          "title": "Mod senyap pun berbunyi",
-          "body": "Penggera atau getaran berulang sehingga anda menghentikannya. Tempoh jeda mengelakkan makluman yang sama daripada berbunyi berkali-kali."
+          "title": "Biar penggera berbunyi kuat"
         }
       ]
     },

@@ -88,19 +88,13 @@
       "note": "Alarmy bez limitu z aplikacji finansowych i Telegrama wymagają planu Pro. Alarmy połączeń działają po ustawieniu NotiCatcher jako aplikacji do identyfikacji rozmówcy i spamu."
     },
     "steps": {
-      "title": "Trzy kroki i gotowe",
+      "title": "Tyle wystarczy",
       "items": [
         {
-          "title": "Wybierz słowa kluczowe",
-          "body": "Dodaj słowa, które mają uruchamiać alarm, i te, które mają być ignorowane."
+          "title": "Dodaj słowo kluczowe"
         },
         {
-          "title": "Wybierz, co sprawdzać",
-          "body": "Powiadomienia z aplikacji, wiadomości tekstowe, połączenia przychodzące lub wszystkie trzy."
-        },
-        {
-          "title": "Usłyszysz nawet po wyciszeniu",
-          "body": "Powtarzający się alarm lub wibracje powiadomią cię i będą działać, aż je wyłączysz. Przerwa między alarmami zapobiega ciągłemu uruchamianiu alarmu przez to samo powiadomienie."
+          "title": "Usłysz głośny alarm"
         }
       ]
     },

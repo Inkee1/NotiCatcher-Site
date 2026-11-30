@@ -88,19 +88,13 @@
       "note": "Le forfait Pro est nécessaire pour recevoir des alarmes sans limite depuis les applications financières et Telegram. Les alarmes d’appel fonctionnent une fois NotiCatcher défini comme application d’identification des appels et de protection antispam."
     },
     "steps": {
-      "title": "Trois étapes, et c’est prêt",
+      "title": "C’est aussi simple que ça",
       "items": [
         {
-          "title": "Choisissez vos mots-clés",
-          "body": "Ajoutez les mots qui doivent déclencher une alarme et ceux à ignorer."
+          "title": "Ajoutez un mot-clé"
         },
         {
-          "title": "Choisissez quoi surveiller",
-          "body": "Les notifications d’applications, les messages texte, les appels entrants ou les trois."
-        },
-        {
-          "title": "Ça sonne, même en silencieux",
-          "body": "Une alarme ou une vibration se répète jusqu’à ce que vous l’arrêtiez. Un délai entre les alertes évite de faire sonner la même notification en boucle."
+          "title": "Laissez l’alarme retentir"
         }
       ]
     },

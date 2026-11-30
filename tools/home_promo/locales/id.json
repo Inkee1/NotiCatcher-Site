@@ -88,19 +88,13 @@
       "note": "Alarm tanpa batas dari aplikasi keuangan dan Telegram memerlukan paket Pro. Alarm panggilan berfungsi setelah kamu mengatur NotiCatcher sebagai aplikasi ID penelepon dan spam."
     },
     "steps": {
-      "title": "Siap dalam tiga langkah",
+      "title": "Semudah itu",
       "items": [
         {
-          "title": "Tentukan kata kunci",
-          "body": "Tambahkan kata yang akan memicu alarm dan kata yang ingin diabaikan."
+          "title": "Tambahkan kata kunci"
         },
         {
-          "title": "Pilih yang ingin dipantau",
-          "body": "Notifikasi aplikasi, pesan teks, panggilan masuk, atau ketiganya."
-        },
-        {
-          "title": "Tetap berbunyi meski senyap",
-          "body": "Alarm atau getaran berulang sampai kamu menghentikannya. Jeda antaralarm mencegah notifikasi yang sama berbunyi berkali-kali."
+          "title": "Dengar alarmnya berbunyi nyaring"
         }
       ]
     },

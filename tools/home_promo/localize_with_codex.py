@@ -167,6 +167,8 @@ def build_prompt(language, en, ko, feedback, existing=None):
         "- hero.intro is one sentence. Exactly three phrases are wrapped in square brackets and shown in a yellow accent: the word for",
         "  'keyword(s)', the word for 'alarm', and the phrase for 'silent mode'. Keep exactly those three [bracketed] phrases, in",
         "  whatever order is natural. It must name all three sources: phone notifications, text messages, and calls.",
+        "- steps sells how easy the app is: steps.title is a short, confident line ('That's all it takes'), and each",
+        "  steps.items[].title is a tiny imperative command of two to four words with no period.",
         "- hero.cases are 'when you...' situations split into before + emphasis + after; the emphasis part is shown in bold.",
         "  Together they must read as one natural sentence; adjust word order freely. 'before' or 'after' may be empty.",
         "",
