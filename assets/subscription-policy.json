@@ -2,8 +2,8 @@
   "version": 2,
   "playReleaseReady": false,
   "trialHours": 168,
-  "freeWindowHours": 48,
-  "freeAlarmLimit": 2,
+  "freeWindowHours": 24,
+  "freeAlarmLimit": 1,
   "paidCacheHours": 72,
   "currency": "USD",
   "plans": {
