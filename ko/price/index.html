@@ -478,7 +478,7 @@
   ]
 }</script>
 <!-- noticatcher-structured-data:end -->
-<style id="subscription-v2-style">.price-card{display:flex;flex-direction:column}.price-card p{line-height:1.65}.price-card .btn{margin-top:auto;align-self:flex-start}.pricing-grid{align-items:stretch}</style></head>
+<style id="subscription-v2-style">.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:920px;align-items:stretch}@media (max-width:720px){.pricing-grid{grid-template-columns:minmax(0,1fr)}}.price-card{display:flex;flex-direction:column}.price-card h2{font-size:1.3rem;line-height:1.35;margin:.35rem 0 1rem;text-wrap:balance}.price-card .card-body{flex:1}.price-card p{line-height:1.65;color:var(--text-muted);font-size:.95rem}.price-card p+p{margin-top:.9rem}.price-card .card-fine{font-size:.82rem}.plan-options{list-style:none;margin:1.25rem 0 0;border-top:1px solid var(--border-light)}.plan-options li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.2rem 1rem;padding:.8rem 0;border-bottom:1px solid var(--border-light);font-weight:600}.plan-options small{font-weight:400;font-size:.85rem;color:var(--text-muted)}.plan-options .plan-trial{color:#fbbf24}.price-card .btn{margin-top:1.75rem;align-self:flex-start}.pricing-header p{max-width:44rem;margin-inline:auto;line-height:1.65;color:var(--text-muted)}.pricing-header .release-pending-v2{margin-top:1.25rem;color:var(--text-main)}:lang(ko) .pricing-header,:lang(ko) .price-card{word-break:keep-all}</style></head>
 <body>
 <div class="bg-glow"></div>
 <nav class="navbar">
@@ -499,44 +499,11 @@
 <div class="pricing-header">
 <i class="bx bxs-check-shield"></i>
 <h1>중요한 알림을 더 이상 놓치지 마세요</h1>
-<p>월간·연간 구독을 선택할 수 있습니다. 가격은 국가와 결제 통화에 따라 다릅니다. 정확한 가격과 적용 가능한 할인은 결제 전 앱의 구매 화면에서 확인하세요.</p><p class="release-pending-v2" role="status" style="border:1px solid #f59e0b;padding:1rem;border-radius:12px;">새 요금제는 다음 앱 업데이트에서 제공됩니다. 현재 이용 가능한 구매 조건은 Google Play에서 확인하세요.</p></div>
+<p dir="auto">월간·연간 구독 또는 한 번 결제하는 평생 이용권을 선택할 수 있습니다. 가격은 국가와 결제 통화에 따라 다릅니다. 정확한 가격과 적용 가능한 할인은 결제 전 앱의 구매 화면에서 확인하세요.</p><p class="release-pending-v2" dir="auto" role="status" style="border:1px solid #f59e0b;padding:1rem;border-radius:12px;">새 요금제는 다음 앱 업데이트에서 제공됩니다. 현재 이용 가능한 구매 조건은 Google Play에서 확인하세요.</p></div>
 <!-- Pricing Cards -->
-<div class="pricing-grid"><div class="price-card free-tier"><div class="card-tier">Free</div><h2>구독 신청 없이 7일 무료</h2><p>전체 기능 7일 체험 후 모든 앱 합계 24시간당 알람 1회 무료. 자동 결제 없음.</p><p>중복 체험 방지를 위해 기기 식별값의 해시를 전송하고 체험 날짜와 사용 횟수를 저장합니다. 체험 시작·복구 및 무료 알람 사용 확인에는 인터넷 연결이 필요합니다. 알림 내용과 키워드는 기기에 보관합니다.</p><a class="btn btn-glass" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">Google Play에서 받기</a></div><div class="price-card special"><div class="card-tier">Basic</div><p>제한 단어가 포함된 알림을 제외한 일반 앱의 키워드 알람 무제한. 금융 앱, Telegram 및 제한 단어 포함 알림은 24시간당 무료 1회를 공유합니다.</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">Google Play에서 받기</a></div><div class="price-card recommended"><div class="card-tier">Pro</div><p>금융 앱과 Telegram을 포함한 모든 앱의 키워드 알람 무제한.</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">Google Play에서 받기</a></div></div>
+<div class="pricing-grid"><article class="price-card free-tier"><div class="card-tier">Free</div><h2 dir="auto">처음 5번은 무료, 그 뒤로도 매주 1번 무료</h2><div class="card-body"><p dir="auto">실제로 울린 강력 알람 5회가 무료입니다. 5회를 다 쓴 뒤에도 매주 월요일에 1회가 새로 채워집니다. 쓰지 않은 횟수는 다음 주로 넘어가지 않습니다. 테스트 알람과, 알람이 울린 뒤 5분 안에 이어서 울린 알람은 횟수에 들어가지 않습니다. 결제수단 등록이나 자동 결제는 없습니다.</p><p class="card-fine" dir="auto">무료 횟수를 기기별로 세기 위해 기기 식별값의 해시를 전송하고 시작 날짜와 사용 횟수를 저장합니다. 알람은 인터넷 연결 없이도 울리며, 사용 횟수는 연결되면 전송됩니다. 알림 내용과 키워드는 기기에 보관합니다.</p></div><a class="btn btn-glass" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">Google Play에서 받기</a></article><article class="price-card recommended"><div class="card-tier">Pro</div><h2 dir="auto">강력 알람 무제한</h2><div class="card-body"><p dir="auto">모든 앱의 강력 알람을 횟수 제한 없이 받습니다. 무료와 다른 점은 알람 횟수뿐이고, 기능은 모두 같습니다.</p><ul class="plan-options" dir="auto"><li><span>월간</span></li><li><span>연간</span><small class="plan-trial">7일 무료 체험</small></li><li><span>평생 이용권</span><small>한 번 결제로 계속 사용</small></li></ul></div><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">Google Play에서 받기</a></article></div>
 <!-- App Category Note -->
-<div class="app-note" style="margin-top: 3rem;">
-<div class="app-note-box">
-<div>
-<p><strong>일반 앱</strong> = 금융/암호화폐 관련 앱과 Telegram을 <em>제외</em>한 모든 앱.<br/> <strong>금융 &amp; Telegram 앱</strong> = 트레이딩 플랫폼, 암호화폐 거래소, 지갑 앱, 그리고 Telegram.</p>
-<button class="restricted-apps-btn" onclick="document.getElementById('apps-modal').classList.add('active')"><i class="bx bx-list-ul"></i> 제한 앱 목록 보기<br/>(금융 &amp; Telegram)</button>
-</div>
-</div>
-</div>
 <!-- Restricted Apps Modal -->
-<div class="modal-overlay" id="apps-modal">
-<div class="modal-content">
-<div class="modal-header">
-<h3><i class="bx bxs-shield-alt-2"></i> 제한 앱<br/>(금융 &amp; Telegram)</h3>
-<button class="modal-close" onclick="document.getElementById('apps-modal').classList.remove('active')">×</button>
-</div>
-<div class="modal-body">
-<p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem; line-height: 1.5;">전체 기능 7일 체험 후 모든 앱 합계 24시간당 알람 1회 무료. 자동 결제 없음. 제한 단어가 포함된 알림을 제외한 일반 앱의 키워드 알람 무제한. 금융 앱, Telegram 및 제한 단어 포함 알림은 24시간당 무료 1회를 공유합니다. 금융 앱과 Telegram을 포함한 모든 앱의 키워드 알람 무제한.</p>
-<div class="app-category">메시징</div>
-<div class="app-list"><span>Telegram</span></div>
-<div class="app-category">암호화폐 거래소(주요)</div>
-<div class="app-list"><span>TradingView</span><span>Binance</span><span>Bybit</span><span>OKX</span> <span>Coinbase</span><span>Crypto.com</span><span>Kraken</span><span>KuCoin</span> <span>Gate</span><span>MEXC</span><span>Bitget</span><span>HTX</span> <span>Bitfinex</span><span>Bitstamp</span><span>Gemini</span><span>CoinEx</span> <span>Phemex</span><span>BingX</span><span>Pionex</span><span>Kraken Pro</span></div>
-<div class="app-category">암호화폐 거래소 및 도구</div>
-<div class="app-list"><span>BitMart</span><span>WhiteBIT</span><span>LBank</span><span>WOO X</span> <span>CoinW</span><span>ProBit Global</span><span>XT.com</span><span>Poloniex</span> <span>Coinigy</span><span>TabTrader</span><span>CoinGlass</span><span>Pionex.US</span> <span>Bitsgap</span><span>Cryptohopper</span><span>GoodCrypto</span><span>WunderTrading</span> <span>WEEX</span><span>Bitpanda</span><span>Bitvavo</span><span>CoinMarketCap</span> <span>CoinGecko</span><span>CoinStats</span><span>Delta by eToro</span><span>CoinTracker</span> <span>Coinpanda</span><span>unchain.app</span><span>Investing.com Crypto</span><span>Crypto Price Alert</span> <span>CryptoRank</span><span>The Crypto App</span><span>Delta Exchange</span><span>Coindisco</span> <span>Edge Wallet</span><span>Crypto Market Cap</span><span>Bitcoin Chart Widget</span><span>CryptoCharts Widget</span> <span>KuCoin Info</span><span>BBX</span><span>Coin Book</span><span>Wealthica</span> <span>Finary</span><span>Trade Republic</span><span>Revolut</span> <span>Crypto Signals (Fortune Traders)</span> <span>Crypto Coin Check</span><span>Bitcoin Crypto News</span> <span>DOPAMINE Crypto</span><span>PayPal</span><span>Bitsnapp Portfolio</span><span>Coin Plaza (KR)</span></div>
-<div class="app-category">Global Stock &amp; Forex Brokers</div>
-<div class="app-list">
-<span>IBKR Mobile</span><span>Schwab Mobile</span><span>thinkorswim</span><span>Fidelity Investments</span><span>E*TRADE</span><span>Trading 212</span><span>XTB</span><span>DEGIRO</span><span>moomoo</span><span>Zerodha Kite</span><span>Upstox</span><span>Groww</span><span>Angel One</span><span>MetaTrader 4</span><span>MetaTrader 5</span><span>cTrader</span><span>OANDA</span>
-</div>
-<div class="app-category">지역 거래소</div>
-<div class="app-list"><span>업비트</span><span>Upbit Global</span><span>빗썸</span><span>코인원</span> <span>코빗</span><span>Coincheck</span><span>bitFlyer</span><span>bitbank</span> <span>GMO Coin</span><span>OKCoin Japan (OKJ)</span><span>CoinDCX</span><span>CoinDCX Pro</span> <span>WazirX</span><span>CoinSwitch</span><span>ZebPay</span><span>Delta Exchange India</span> <span>BtcTurk</span><span>Paribu</span><span>Binance TR</span><span>CoinTR</span> <span>Indodax</span><span>Tokocrypto</span><span>Coins (PH/TH)</span><span>Bitkub</span> <span>Mercado Bitcoin</span><span>Bitso</span><span>Bitybank</span><span>Yellow Card</span> <span>VALR</span><span>Luno</span><span>NDAX</span><span>Coinsquare (Canada)</span> <span>CoinSpot</span><span>Independent Reserve</span><span>Bitcoin.com.au</span><span>Swyftx</span> <span>WhiteBIT TR</span><span>WhiteBIT GE</span><span>GOPAX</span><span>Coinhako</span> <span>Pintu</span><span>BtcTurk Hisse</span><span>Newton (Canada)</span><span>Shakepay (Canada)</span> <span>CoinJar</span><span>Bitbns</span><span>Bitbns Pay</span> <span>Robinhood</span><span>Webull</span><span>eToro</span></div>
-<div class="app-category">지갑</div>
-<div class="app-list"><span>MetaMask</span><span>Trust Wallet</span><span>Phantom</span><span>OKX Wallet</span> <span>Base (Coinbase Wallet)</span><span>Rainbow</span><span>Exodus</span><span>Ledger Live</span> <span>Trezor Suite</span><span>Tangem</span><span>SafePal</span><span>imToken</span> <span>TokenPocket</span><span>Zerion</span><span>Safe{Wallet}</span><span>Coin Wallet (Coin.Space)</span> <span>FoxWallet</span><span>Leather</span></div>
-</div>
-</div>
-</div>
 <!-- Checkout Overlay -->
 <script defer="" src="js/lang-widget.js"></script>
 <footer id="wisesignal-legal-footer" style="margin-top: 4rem; padding: 3rem 5% 2.5rem; color: rgba(148,163,184,0.90); font-size: 0.82rem; line-height: 1.7; text-align: center;">

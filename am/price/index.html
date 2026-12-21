@@ -478,7 +478,7 @@
   ]
 }</script>
 <!-- noticatcher-structured-data:end -->
-<style id="subscription-v2-style">.price-card{display:flex;flex-direction:column}.price-card p{line-height:1.65}.price-card .btn{margin-top:auto;align-self:flex-start}.pricing-grid{align-items:stretch}</style></head>
+<style id="subscription-v2-style">.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:920px;align-items:stretch}@media (max-width:720px){.pricing-grid{grid-template-columns:minmax(0,1fr)}}.price-card{display:flex;flex-direction:column}.price-card h2{font-size:1.3rem;line-height:1.35;margin:.35rem 0 1rem;text-wrap:balance}.price-card .card-body{flex:1}.price-card p{line-height:1.65;color:var(--text-muted);font-size:.95rem}.price-card p+p{margin-top:.9rem}.price-card .card-fine{font-size:.82rem}.plan-options{list-style:none;margin:1.25rem 0 0;border-top:1px solid var(--border-light)}.plan-options li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.2rem 1rem;padding:.8rem 0;border-bottom:1px solid var(--border-light);font-weight:600}.plan-options small{font-weight:400;font-size:.85rem;color:var(--text-muted)}.plan-options .plan-trial{color:#fbbf24}.price-card .btn{margin-top:1.75rem;align-self:flex-start}.pricing-header p{max-width:44rem;margin-inline:auto;line-height:1.65;color:var(--text-muted)}.pricing-header .release-pending-v2{margin-top:1.25rem;color:var(--text-main)}:lang(ko) .pricing-header,:lang(ko) .price-card{word-break:keep-all}</style></head>
 <body>
 <div class="bg-glow"></div>
 <nav class="navbar">
@@ -499,44 +499,11 @@
 <div class="pricing-header">
 <i class="bx bxs-check-shield"></i>
 <h1>አስፈላጊውን ከእንግዲህ አትሳቱ</h1>
-<p>ወርሃዊ ወይም ዓመታዊ ምዝገባ ይምረጡ። ዋጋዎች እንደ አገር እና የክፍያ ምንዛሬ ይለያያሉ። ከመክፈልዎ በፊት ለእርስዎ የሚተገበረውን ዋጋ እና የሚገኙ ቅናሾችን በመተግበሪያው የግዢ ገጽ ላይ ያረጋግጡ።</p><p class="release-pending-v2" role="status" style="border:1px solid #f59e0b;padding:1rem;border-radius:12px;">እነዚህ ዕቅዶች በሚቀጥለው የመተግበሪያ ዝማኔ ይገኛሉ። በአሁኑ ጊዜ ለእርስዎ የሚገኙትን ውሎች Google Playን ያረጋግጡ።</p></div>
+<p dir="auto">ወርሃዊ ወይም ዓመታዊ ምዝገባ፣ ወይም አንድ ጊዜ ከፍለው የሚያገኙትን የዕድሜ ልክ ዕቅድ ይምረጡ። ዋጋዎች እንደ አገር እና የክፍያ ምንዛሬ ይለያያሉ። ከመክፈልዎ በፊት ለእርስዎ የሚተገበረውን ዋጋ እና የሚገኙ ቅናሾችን በመተግበሪያው የግዢ ገጽ ላይ ያረጋግጡ።</p><p class="release-pending-v2" dir="auto" role="status" style="border:1px solid #f59e0b;padding:1rem;border-radius:12px;">እነዚህ ዕቅዶች በሚቀጥለው የመተግበሪያ ዝማኔ ይገኛሉ። በአሁኑ ጊዜ ለእርስዎ የሚገኙትን ውሎች Google Playን ያረጋግጡ።</p></div>
 <!-- Pricing Cards -->
-<div class="pricing-grid"><div class="price-card free-tier"><div class="card-tier">Free</div><h2>7 ቀናት ነፃ፣ ያለደንበኝነት ምዝገባ</h2><p>ሁሉንም ተግባራት ለ7 ቀናት ይጠቀሙ። ከዚያ በኋላ በየ24 ሰዓቱ በድምሩ 1 ማንቂያ ያገኛሉ። ክፍያ በራስ-ሰር አይፈጸምም።</p><p>የሙከራ ጊዜውን በተደጋጋሚ መጠቀምን ለመከላከል የመሣሪያዎን መለያ በሃሽ መልክ እንልካለን። የሙከራ ቀኖችንና የአጠቃቀም ብዛትንም እናስቀምጣለን። ሙከራውን ለመጀመር ወይም ወደነበረበት ለመመለስ እንዲሁም ነፃውን ማንቂያ ለመጠቀም ፈቃድ ለማግኘት የበይነመረብ ግንኙነት ያስፈልጋል። የማሳወቂያ ጽሑፍና ቁልፍ ቃላት በመሣሪያዎ ላይ ይቆያሉ።</p><a class="btn btn-glass" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">በ Google Play ላይ ያግኙት።</a></div><div class="price-card special"><div class="card-tier">Basic</div><p>ገደብ የተጣለባቸውን ቁልፍ ቃላት ከያዙ ማሳወቂያዎች በስተቀር፣ ለአጠቃላይ መተግበሪያዎች የቁልፍ ቃል ማንቂያዎችን ያለገደብ ይጠቀሙ። የፋይናንስ መተግበሪያዎች፣ Telegram እና ገደብ የተጣለባቸውን ቁልፍ ቃላት የያዙ ማሳወቂያዎች በየ24 ሰዓቱ 1 ነፃ ማንቂያ ይጋራሉ።</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">በ Google Play ላይ ያግኙት።</a></div><div class="price-card recommended"><div class="card-tier">Pro</div><p>የፋይናንስ መተግበሪያዎችን እና ቴሌግራምን ጨምሮ ለሁሉም መተግበሪያዎች ያልተገደበ ቁልፍ ቃል ማንቂያዎች።</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">በ Google Play ላይ ያግኙት።</a></div></div>
+<div class="pricing-grid"><article class="price-card free-tier"><div class="card-tier">Free</div><h2 dir="auto">የመጀመሪያዎቹ 5 ማንቂያዎች ነፃ፣ ከዚያ በየሳምንቱ 1 ነፃ</h2><div class="card-body"><p dir="auto">የመጀመሪያዎቹ 5 ኃይለኛ ማንቂያዎች ነፃ ናቸው። 5ቱንም ከተጠቀሙ በኋላ በየሰኞው 1 ነፃ ማንቂያ ያገኛሉ። ያልተጠቀሙበት ማንቂያ ወደ ቀጣዩ ሳምንት አይተላለፍም። የሙከራ ማንቂያዎችና አንድ ማንቂያ ከጮኸ በኋላ በ5 ደቂቃ ውስጥ የሚጮኹ ማንቂያዎች አይቆጠሩም። የመክፈያ ዘዴ ማስመዝገብ አያስፈልግም፣ ክፍያም በራስ ሰር አይፈጸምም።</p><p class="card-fine" dir="auto">ነፃ ማንቂያዎችን በየመሣሪያው ለመቁጠር የመሣሪያዎን መለያ በሃሽ መልክ እንልካለን። የጀመሩበትን ቀንና ማንቂያዎቹን ስንት ጊዜ እንደተጠቀሙ እናስቀምጣለን። ማንቂያዎች የበይነመረብ ግንኙነት ሳይኖርም ይጮኻሉ። ከበይነመረብ ጋር ሲገናኙ የአጠቃቀም ቆጠራው ይላካል። የማሳወቂያ ጽሑፍና ቁልፍ ቃላት በመሣሪያዎ ላይ ይቆያሉ።</p></div><a class="btn btn-glass" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">በ Google Play ላይ ያግኙት።</a></article><article class="price-card recommended"><div class="card-tier">Pro</div><h2 dir="auto">ያልተገደቡ ኃይለኛ ማንቂያዎች</h2><div class="card-body"><p dir="auto">ከሁሉም መተግበሪያዎች ያልተገደቡ ኃይለኛ ማንቂያዎችን ያገኛሉ። ከነፃው ዕቅድ የሚለየው በማንቂያዎች ብዛት ብቻ ነው። ሁሉም ባህሪያት ተመሳሳይ ናቸው።</p><ul class="plan-options" dir="auto"><li><span>ወርሃዊ</span></li><li><span>ዓመታዊ</span><small class="plan-trial">የ7 ቀን ነፃ ሙከራ</small></li><li><span>የዕድሜ ልክ</span><small>አንድ ጊዜ ይክፈሉ፣ ለዘለቄታው ይጠቀሙ</small></li></ul></div><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">በ Google Play ላይ ያግኙት።</a></article></div>
 <!-- App Category Note -->
-<div class="app-note" style="margin-top: 3rem;">
-<div class="app-note-box">
-<div>
-<p><strong>አጠቃላይ መተግበሪያዎች</strong> = ከፋይናንስ/ክሪፕቶ ጋር የተያያዙ መተግበሪያዎችና Telegram <em>በስተቀር</em> ማንኛውም መተግበሪያ።<br/> <strong>የፋይናንስ እና Telegram መተግበሪያዎች</strong> = የንግድ መድረኮች፣ የክሪፕቶ ልውውጦች፣ የዋሌት መተግበሪያዎች እና Telegram።</p>
-<button class="restricted-apps-btn" onclick="document.getElementById('apps-modal').classList.add('active')"><i class="bx bx-list-ul"></i> የተገደቡ መተግበሪያዎች ዝርዝር ይመልከቱ<br/>(ፋይናንስ &amp; Telegram)</button>
-</div>
-</div>
-</div>
 <!-- Restricted Apps Modal -->
-<div class="modal-overlay" id="apps-modal">
-<div class="modal-content">
-<div class="modal-header">
-<h3><i class="bx bxs-shield-alt-2"></i> የተገደቡ መተግበሪያዎች<br/>(ፋይናንስ &amp; Telegram)</h3>
-<button class="modal-close" onclick="document.getElementById('apps-modal').classList.remove('active')">×</button>
-</div>
-<div class="modal-body">
-<p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem; line-height: 1.5;">ሁሉንም ተግባራት ለ7 ቀናት ይጠቀሙ። ከዚያ በኋላ በየ24 ሰዓቱ በድምሩ 1 ማንቂያ ያገኛሉ። ክፍያ በራስ-ሰር አይፈጸምም። ገደብ የተጣለባቸውን ቁልፍ ቃላት ከያዙ ማሳወቂያዎች በስተቀር፣ ለአጠቃላይ መተግበሪያዎች የቁልፍ ቃል ማንቂያዎችን ያለገደብ ይጠቀሙ። የፋይናንስ መተግበሪያዎች፣ Telegram እና ገደብ የተጣለባቸውን ቁልፍ ቃላት የያዙ ማሳወቂያዎች በየ24 ሰዓቱ 1 ነፃ ማንቂያ ይጋራሉ። የፋይናንስ መተግበሪያዎችን እና ቴሌግራምን ጨምሮ ለሁሉም መተግበሪያዎች ያልተገደበ ቁልፍ ቃል ማንቂያዎች።</p>
-<div class="app-category">መልዕክት ላክ</div>
-<div class="app-list"><span>Telegram</span></div>
-<div class="app-category">ዋና የክሪፕቶ ልውውጦች</div>
-<div class="app-list"><span>TradingView</span><span>Binance</span><span>Bybit</span><span>OKX</span> <span>Coinbase</span><span>Crypto.com</span><span>Kraken</span><span>KuCoin</span> <span>Gate</span><span>MEXC</span><span>Bitget</span><span>HTX</span> <span>Bitfinex</span><span>Bitstamp</span><span>Gemini</span><span>CoinEx</span> <span>Phemex</span><span>BingX</span><span>Pionex</span><span>Kraken Pro</span></div>
-<div class="app-category">የክሪፕቶ ልውውጦች እና መሳሪያዎች</div>
-<div class="app-list"><span>BitMart</span><span>WhiteBIT</span><span>LBank</span><span>WOO X</span> <span>CoinW</span><span>ProBit Global</span><span>XT.com</span><span>Poloniex</span> <span>Coinigy</span><span>TabTrader</span><span>CoinGlass</span><span>Pionex.US</span> <span>Bitsgap</span><span>Cryptohopper</span><span>GoodCrypto</span><span>WunderTrading</span> <span>WEEX</span><span>Bitpanda</span><span>Bitvavo</span><span>CoinMarketCap</span> <span>CoinGecko</span><span>CoinStats</span><span>Delta by eToro</span><span>CoinTracker</span> <span>Coinpanda</span><span>unchain.app</span><span>Investing.com Crypto</span><span>Crypto Price Alert</span> <span>CryptoRank</span><span>The Crypto App</span><span>Delta Exchange</span><span>Coindisco</span> <span>Edge Wallet</span><span>Crypto Market Cap</span><span>Bitcoin Chart Widget</span><span>CryptoCharts Widget</span> <span>KuCoin Info</span><span>BBX</span><span>Coin Book</span><span>Wealthica</span> <span>Finary</span><span>Trade Republic</span><span>Revolut</span> <span>Crypto Signals (Fortune Traders)</span> <span>Crypto Coin Check</span><span>Bitcoin Crypto News</span> <span>DOPAMINE Crypto</span><span>PayPal</span><span>Bitsnapp Portfolio</span><span>Coin Plaza (KR)</span></div>
-<div class="app-category">ዓለም አቀፍ የአክሲዮንና የውጭ ምንዛሬ ደላሎች</div>
-<div class="app-list">
-<span>IBKR Mobile</span><span>Schwab Mobile</span><span>thinkorswim</span><span>Fidelity Investments</span><span>E*TRADE</span><span>Trading 212</span><span>XTB</span><span>DEGIRO</span><span>moomoo</span><span>Zerodha Kite</span><span>Upstox</span><span>Groww</span><span>Angel One</span><span>MetaTrader 4</span><span>MetaTrader 5</span><span>cTrader</span><span>OANDA</span>
-</div>
-<div class="app-category">ክልላዊ ኤክስቼንጅዎች</div>
-<div class="app-list"><span>Upbit</span><span>Upbit Global</span><span>Bithumb</span><span>Coinone</span> <span>Korbit</span><span>Coincheck</span><span>bitFlyer</span><span>bitbank</span> <span>GMO Coin</span><span>OKCoin Japan (OKJ)</span><span>CoinDCX</span><span>CoinDCX Pro</span> <span>WazirX</span><span>CoinSwitch</span><span>ZebPay</span><span>Delta Exchange India</span> <span>BtcTurk</span><span>Paribu</span><span>Binance TR</span><span>CoinTR</span> <span>Indodax</span><span>Tokocrypto</span><span>Coins (PH/TH)</span><span>Bitkub</span> <span>Mercado Bitcoin</span><span>Bitso</span><span>Bitybank</span><span>Yellow Card</span> <span>VALR</span><span>Luno</span><span>NDAX</span><span>Coinsquare (Canada)</span> <span>CoinSpot</span><span>Independent Reserve</span><span>Bitcoin.com.au</span><span>Swyftx</span> <span>WhiteBIT TR</span><span>WhiteBIT GE</span><span>GOPAX</span><span>Coinhako</span> <span>Pintu</span><span>BtcTurk Hisse</span><span>Newton (Canada)</span><span>Shakepay (Canada)</span> <span>CoinJar</span><span>Bitbns</span><span>Bitbns Pay</span> <span>Robinhood</span><span>Webull</span><span>eToro</span></div>
-<div class="app-category">ዋሌቶች</div>
-<div class="app-list"><span>MetaMask</span><span>Trust Wallet</span><span>Phantom</span><span>OKX Wallet</span> <span>Base (Coinbase Wallet)</span><span>Rainbow</span><span>Exodus</span><span>Ledger Live</span> <span>Trezor Suite</span><span>Tangem</span><span>SafePal</span><span>imToken</span> <span>TokenPocket</span><span>Zerion</span><span>Safe{Wallet}</span><span>Coin Wallet (Coin.Space)</span> <span>FoxWallet</span><span>Leather</span></div>
-</div>
-</div>
-</div>
 <!-- Checkout Overlay -->
 <script defer="" src="js/lang-widget.js"></script>
 <footer id="wisesignal-legal-footer" style="margin-top: 4rem; padding: 3rem 5% 2.5rem; color: rgba(148,163,184,0.90); font-size: 0.82rem; line-height: 1.7; text-align: center;">

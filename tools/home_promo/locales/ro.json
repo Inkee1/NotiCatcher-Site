@@ -85,7 +85,7 @@
           "after": ": ai primit salariul de 3.200,00 lei"
         }
       ],
-      "note": "Pentru alarme nelimitate de la aplicații financiare și Telegram, ai nevoie de planul Pro. Alarmele pentru apeluri funcționează după ce setezi NotiCatcher ca aplicație pentru identificarea apelantului și a apelurilor spam."
+      "note": "Alarmele pentru apeluri funcționează după ce setezi NotiCatcher ca aplicație pentru identificarea apelantului și a apelurilor spam."
     },
     "steps": {
       "title": "Atât ai de făcut",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Nu rata următorul mesaj important",
-      "body": "Încearcă toate funcțiile gratuit timp de 7 zile. Nu ai nevoie de o metodă de plată.",
+      "body": "Primele 5 alarme sunt gratuite. Nu ai nevoie de o metodă de plată.",
       "privacy": "Conținutul notificărilor este comparat cu cuvintele-cheie pe dispozitivul tău și nu este trimis către serverele noastre.",
       "play": "Descarcă din Google Play",
       "plans": "Vezi planurile"

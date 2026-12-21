@@ -85,7 +85,7 @@
           "after": ": nómina de 3.200,00 € recibida"
         }
       ],
-      "note": "Para tener alarmas ilimitadas de aplicaciones financieras y Telegram necesitas el plan Pro. Las alarmas de llamadas funcionan cuando configuras NotiCatcher como aplicación de identificación de llamadas y spam."
+      "note": "Para que funcionen las alarmas de llamadas, configura NotiCatcher como aplicación de identificación de llamadas y spam."
     },
     "steps": {
       "title": "Así de fácil",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Que no se te escape lo importante",
-      "body": "Prueba todas las funciones gratis durante 7 días. No necesitas añadir ningún método de pago.",
+      "body": "Tus primeras 5 alarmas son gratis. No necesitas añadir ningún método de pago.",
       "privacy": "El contenido de las notificaciones se compara con tus palabras clave en tu dispositivo y no se envía a nuestros servidores.",
       "play": "Descárgalo en Google Play",
       "plans": "Ver planes"

@@ -85,7 +85,7 @@
           "after": ": wynagrodzenie w wysokości 3 200,00 zł"
         }
       ],
-      "note": "Alarmy bez limitu z aplikacji finansowych i Telegrama wymagają planu Pro. Alarmy połączeń działają po ustawieniu NotiCatcher jako aplikacji do identyfikacji rozmówcy i spamu."
+      "note": "Aby włączyć alarmy dla połączeń przychodzących, ustaw NotiCatcher jako aplikację do identyfikacji rozmówców i wykrywania spamu."
     },
     "steps": {
       "title": "Tyle wystarczy",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Nie przegap kolejnej ważnej wiadomości",
-      "body": "Wypróbuj wszystkie funkcje za darmo przez 7 dni. Nie musisz podawać metody płatności.",
+      "body": "Pierwsze 5 alarmów masz za darmo. Nie musisz podawać metody płatności.",
       "privacy": "Treść powiadomień jest porównywana ze słowami kluczowymi na twoim urządzeniu i nie jest wysyłana na nasze serwery.",
       "play": "Pobierz z Google Play",
       "plans": "Zobacz plany"

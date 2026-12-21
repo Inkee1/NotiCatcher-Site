@@ -85,7 +85,7 @@
           "after": ": salário de R$ 3.200,00 recebido"
         }
       ],
-      "note": "Para receber alarmes ilimitados de apps financeiros e do Telegram, é preciso ter o plano Pro. Os alarmes de chamadas funcionam depois que você define o NotiCatcher como seu app de identificação de chamadas e spam."
+      "note": "Os alarmes de chamadas funcionam depois que você define o NotiCatcher como seu app de identificação de chamadas e spam."
     },
     "steps": {
       "title": "Simples assim",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Não perca o próximo aviso importante",
-      "body": "Experimente todos os recursos grátis por 7 dias. Não precisa cadastrar uma forma de pagamento.",
+      "body": "Seus primeiros 5 alarmes são grátis. Não precisa cadastrar uma forma de pagamento.",
       "privacy": "O conteúdo das notificações é comparado com suas palavras-chave no próprio aparelho e não é enviado aos nossos servidores.",
       "play": "Baixe no Google Play",
       "plans": "Ver planos"

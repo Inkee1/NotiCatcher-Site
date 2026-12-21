@@ -85,7 +85,7 @@
           "after": ": ricevuto stipendio di 3.200,00 €"
         }
       ],
-      "note": "Per ricevere avvisi sonori illimitati dalle app finanziarie e da Telegram serve il piano Pro. Gli avvisi per le chiamate funzionano dopo aver impostato NotiCatcher come app per l’identificazione delle chiamate e lo spam."
+      "note": "Per ricevere gli avvisi sonori per le chiamate, imposta NotiCatcher come app per l’identificazione delle chiamate e dello spam."
     },
     "steps": {
       "title": "È tutto qui",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Non perderti il prossimo messaggio importante",
-      "body": "Prova tutte le funzioni gratis per 7 giorni. Non serve un metodo di pagamento.",
+      "body": "I primi 5 avvisi sonori sono gratis. Non serve un metodo di pagamento.",
       "privacy": "Il contenuto delle notifiche viene confrontato con le tue parole chiave sul tuo dispositivo e non viene inviato ai nostri server.",
       "play": "Scarica su Google Play",
       "plans": "Scopri i piani"

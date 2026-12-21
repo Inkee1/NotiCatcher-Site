@@ -85,7 +85,7 @@
           "after": ": 32.000,00 ₺ maaşınız hesabınıza yatırıldı"
         }
       ],
-      "note": "Finans uygulamaları ve Telegram'dan sınırsız alarm almak için Pro planı gerekir. Arama alarmları, NotiCatcher'ı arayan kimliği ve spam uygulaması olarak ayarladıktan sonra çalışır."
+      "note": "Arama alarmlarının çalışması için NotiCatcher'ı arayan kimliği ve spam uygulaması olarak seçin."
     },
     "steps": {
       "title": "İşte bu kadar",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Bir sonraki önemli mesajı kaçırmayın",
-      "body": "Tüm özellikleri 7 gün ücretsiz deneyin. Ödeme yöntemi eklemeniz gerekmez.",
+      "body": "İlk 5 alarmınız ücretsiz. Ödeme yöntemi eklemeniz gerekmez.",
       "privacy": "Bildirim içerikleri cihazınızda anahtar kelimelerinizle karşılaştırılır ve sunucularımıza gönderilmez.",
       "play": "Google Play'den indirin",
       "plans": "Planları inceleyin"

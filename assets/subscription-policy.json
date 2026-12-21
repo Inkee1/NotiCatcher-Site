@@ -1,30 +1,32 @@
 {
   "version": 2,
   "playReleaseReady": false,
-  "trialHours": 168,
-  "freeWindowHours": 24,
-  "freeAlarmLimit": 1,
+  "trialAlarms": 5,
+  "weeklyAlarms": 1,
+  "cooldownMinutes": 5,
   "paidCacheHours": 72,
   "currency": "USD",
   "plans": {
     "basic": {
       "productId": "noticatcher_basic_v2",
-      "intro": 0.9,
       "monthly": 2.4,
       "annual": 19.9
     },
     "pro": {
       "productId": "noticatcher_pro_v2",
-      "intro": 1.9,
-      "monthly": 4.9,
+      "monthly": 3.9,
       "annual": 29.9
     }
+  },
+  "lifetime": {
+    "productId": "noticatcher_lifetime",
+    "price": 49.9
   },
   "basePlanIds": {
     "monthly": "monthly",
     "annual": "annual"
   },
-  "introOfferId": "first-month",
+  "annualTrialOfferId": "annual-trial",
   "legacyProProductIds": [
     "noticatcher_basic",
     "noticatcher_pro_yearly",

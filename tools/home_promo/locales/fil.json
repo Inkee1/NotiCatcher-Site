@@ -85,7 +85,7 @@
           "after": ": pumasok na ang suweldong ₱32,000.00"
         }
       ],
-      "note": "Kailangan ang Pro plan para sa walang limitasyong alarm mula sa mga financial app at Telegram. Para gumana ang alarm sa tawag, itakda ang NotiCatcher bilang caller ID at spam app mo."
+      "note": "Para gumana ang alarm sa tawag, itakda ang NotiCatcher bilang caller ID at spam app mo."
     },
     "steps": {
       "title": "Ganito lang kadali",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Huwag palampasin ang susunod na mahalagang mensahe",
-      "body": "Subukan nang libre ang lahat ng feature sa loob ng 7 araw. Hindi kailangan ng paraan ng pagbabayad.",
+      "body": "Libre ang unang 5 alarm mo. Hindi mo kailangang magdagdag ng paraan ng pagbabayad.",
       "privacy": "Sa device mo mismo inihahambing ang mga notification sa mga keyword mo. Hindi ipinapadala ang nilalaman ng mga notification sa aming mga server.",
       "play": "Kunin sa Google Play",
       "plans": "Tingnan ang mga plan"

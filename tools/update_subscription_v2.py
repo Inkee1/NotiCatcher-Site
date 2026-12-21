@@ -19,14 +19,42 @@ def fragment(value):
     return BeautifulSoup(value, 'html.parser')
 
 def price_grid(copy):
-    cards = [f'<div class="price-card free-tier"><div class="card-tier">Free</div>'
-             f'<h2>{text(copy,"v2TrialTitle")}</h2><p>{text(copy,"v2FreeBenefits")}</p>'
-             f'<p>{text(copy,"v2DataNotice")}</p><a class="btn btn-glass" href="{PLAY}">{text(copy,"v2Download")}</a></div>']
-    for name in POLICY['plans']:
-        cards.append(f'<div class="price-card {"recommended" if name == "pro" else "special"}">'
-          f'<div class="card-tier">{name.title()}</div><p>{text(copy,"v2ProBenefits" if name == "pro" else "v2BasicBenefits")}</p>'
-          f'<a class="btn btn-primary" href="{PLAY}">{text(copy,"v2Download")}</a></div>')
-    return '<div class="pricing-grid">' + ''.join(cards) + '</div>'
+    """Free and the one paid plan. Prices are regional, so none are printed here."""
+    options = [(copy['v2MonthlyLabel'], ''),
+               (copy['v2AnnualLabel'], f'<small class="plan-trial">{text(copy,"planTrialBadge")}</small>'),
+               (copy['planLifetime'], f'<small>{text(copy,"planLifetimeNote")}</small>')]
+    rows = ''.join(f'<li><span>{html.escape(name)}</span>{note}</li>' for name, note in options)
+    return ('<div class="pricing-grid">'
+            '<article class="price-card free-tier"><div class="card-tier">Free</div>'
+            f'<h2 dir="auto">{text(copy,"v2TrialTitle")}</h2><div class="card-body"><p dir="auto">{text(copy,"v2TrialBody")}</p>'
+            f'<p class="card-fine" dir="auto">{text(copy,"v2DataNotice")}</p></div>'
+            f'<a class="btn btn-glass" href="{PLAY}">{text(copy,"v2Download")}</a></article>'
+            '<article class="price-card recommended"><div class="card-tier">Pro</div>'
+            f'<h2 dir="auto">{text(copy,"paidState")}</h2><div class="card-body"><p dir="auto">{text(copy,"v2UnlimitedBenefits")}</p>'
+            f'<ul class="plan-options" dir="auto">{rows}</ul></div>'
+            f'<a class="btn btn-primary" href="{PLAY}">{text(copy,"v2Download")}</a></article></div>')
+
+PRICE_STYLE = (
+    '.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:920px;align-items:stretch}'
+    '@media (max-width:720px){.pricing-grid{grid-template-columns:minmax(0,1fr)}}'
+    '.price-card{display:flex;flex-direction:column}'
+    '.price-card h2{font-size:1.3rem;line-height:1.35;margin:.35rem 0 1rem;text-wrap:balance}'
+    '.price-card .card-body{flex:1}'
+    '.price-card p{line-height:1.65;color:var(--text-muted);font-size:.95rem}'
+    '.price-card p+p{margin-top:.9rem}'
+    '.price-card .card-fine{font-size:.82rem}'
+    '.plan-options{list-style:none;margin:1.25rem 0 0;border-top:1px solid var(--border-light)}'
+    '.plan-options li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;'
+    'gap:.2rem 1rem;padding:.8rem 0;border-bottom:1px solid var(--border-light);font-weight:600}'
+    '.plan-options small{font-weight:400;font-size:.85rem;color:var(--text-muted)}'
+    '.plan-options .plan-trial{color:#fbbf24}'
+    '.price-card .btn{margin-top:1.75rem;align-self:flex-start}'
+    '.pricing-header p{max-width:44rem;margin-inline:auto;line-height:1.65;color:var(--text-muted)}'
+    '.pricing-header .release-pending-v2{margin-top:1.25rem;color:var(--text-main)}'
+    ':lang(ko) .pricing-header,:lang(ko) .price-card{word-break:keep-all}')
+
+# FAQ entries this script owns, by their position in the original page.
+FAQ_SLOTS = {1: 'restricted', 2: 'free', 3: 'paid', 4: 'manage', 7: 'privacy'}
 
 def update_schema(soup, copy):
     def visit(value):
@@ -71,12 +99,11 @@ def update_page(path, lang, page):
         intro = soup.select_one('.pricing-header') or soup.select_one('.page-header')
         if intro:
             for p in intro.find_all('p'): p.decompose()
-            intro.append(fragment(f'<p>{text(copy,"v2ReferencePrice")}</p>'))
+            intro.append(fragment(f'<p dir="auto">{text(copy,"v2ReferencePrice")}</p>'))
             if not POLICY.get('playReleaseReady', False):
-                intro.append(fragment(f'<p role="status" class="release-pending-v2" style="border:1px solid #f59e0b;padding:1rem;border-radius:12px;">{text(copy,"v2ReleasePending")}</p>'))
-        modal_text = soup.select_one('#apps-modal .modal-body p')
-        if modal_text: modal_text.string = copy['v2FreeBenefits'] + ' ' + copy['v2BasicBenefits'] + ' ' + copy['v2ProBenefits']
-        for obsolete in soup.select('#checkout-overlay, #checkout-debug-panel'):
+                intro.append(fragment(f'<p role="status" class="release-pending-v2" dir="auto" style="border:1px solid #f59e0b;padding:1rem;border-radius:12px;">{text(copy,"v2ReleasePending")}</p>'))
+        # Every app is treated the same now, so the restricted-app note and list are gone.
+        for obsolete in soup.select('#checkout-overlay, #checkout-debug-panel, .app-note, #apps-modal'):
             obsolete.decompose()
         if not soup.select_one('script[data-subscription-navigation]'):
             soup.body.append(fragment('<script data-subscription-navigation>document.getElementById("mobile-menu-btn")?.addEventListener("click",()=>document.getElementById("nav-links")?.classList.toggle("active"));</script>'))
@@ -84,22 +111,28 @@ def update_page(path, lang, page):
         if style is None:
             style = soup.new_tag('style', id='subscription-v2-style')
             soup.head.append(style)
-        style.string = '.price-card{display:flex;flex-direction:column}.price-card p{line-height:1.65}.price-card .btn{margin-top:auto;align-self:flex-start}.pricing-grid{align-items:stretch}'
+        style.string = PRICE_STYLE
     if page == 'faq':
         items = soup.select('.faq-item')
+        if not soup.select('.faq-item[data-v2]'):
+            for index, slot in FAQ_SLOTS.items():
+                if index < len(items): items[index]['data-v2'] = slot
+        for obsolete in soup.select('.faq-item[data-v2="restricted"]'):
+            obsolete.decompose()
         replacements = {
-          2:(copy['v2TrialTitle'], copy['v2TrialBody'] + ' ' + copy['v2DataNotice']),
-          3:('Basic / Pro', copy['v2BasicBenefits'] + ' ' + copy['v2ProBenefits'] + ' ' + copy['v2ReferencePrice']),
-          4:(copy['v2StatusTitle'], copy['v2ContinueCancel'] + '. ' + copy['v2LegacyBody']),
-          7:(copy['v2Privacy'], copy['v2DataNotice']),
+          'free':(copy['v2TrialTitle'], copy['v2TrialBody'] + ' ' + copy['v2DataNotice']),
+          'paid':(copy['paidState'], copy['v2UnlimitedBenefits'] + ' ' + copy['v2ReferencePrice']),
+          'manage':(copy['v2StatusTitle'], copy['v2ContinueCancel'] + '. ' + copy['v2LegacyBody']),
+          'privacy':(copy['v2Privacy'], copy['v2DataNotice']),
         }
-        for index, (question, answer) in replacements.items():
-            if index >= len(items): continue
-            button = items[index].select_one('.faq-question'); button.clear()
+        for slot, (question, answer) in replacements.items():
+            item = soup.select_one(f'.faq-item[data-v2="{slot}"]')
+            if item is None: continue
+            button = item.select_one('.faq-question'); button.clear()
             button.append(question); button.append(fragment('<i class="bx bx-chevron-down"></i>'))
-            body = items[index].select_one('.faq-answer'); body.clear()
+            body = item.select_one('.faq-answer'); body.clear()
             body.append(fragment('<p>' + html.escape(answer) + '</p>'))
-            if index == 3: body.append(fragment(f'<p><a href="/{lang}/price/">Basic / Pro</a></p>'))
+            if slot == 'paid': body.append(fragment(f'<p><a href="/{lang}/price/">{text(copy,"paidState")}</a></p>'))
     if page == 'myinfo':
         for node in soup.select('[data-tab="signup"], #btn-google-signup'):
             node.decompose()

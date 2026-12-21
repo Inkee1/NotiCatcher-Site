@@ -85,7 +85,7 @@
           "after": ": palkka 3 200,00 € vastaanotettu"
         }
       ],
-      "note": "Finanssisovellusten ja Telegramin rajattomat hälytykset vaativat Pro-tilauksen. Puheluhälytykset toimivat, kun asetat NotiCatcherin sovellukseksi, joka tunnistaa soittajat ja häiriöpuhelut."
+      "note": "Puheluhälytykset toimivat, kun asetat NotiCatcherin sovellukseksi, joka tunnistaa soittajat ja häiriöpuhelut."
     },
     "steps": {
       "title": "Näin helppoa se on",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Huomaa seuraava tärkeä viesti",
-      "body": "Kokeile kaikkia ominaisuuksia ilmaiseksi 7 päivän ajan. Maksutapaa ei tarvita.",
+      "body": "Ensimmäiset 5 hälytystä ovat ilmaisia. Et tarvitse maksutapaa.",
       "privacy": "Ilmoitusten sisältöä verrataan avainsanoihisi omalla laitteellasi, eikä sitä lähetetä palvelimillemme.",
       "play": "Lataa Google Playsta",
       "plans": "Katso tilaukset"

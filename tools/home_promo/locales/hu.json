@@ -85,7 +85,7 @@
           "after": ": 320 000 Ft munkabér érkezett"
         }
       ],
-      "note": "A pénzügyi appokból és a Telegramból érkező korlátlan riasztásokhoz Pro csomag szükséges. A hívásriasztásokhoz állítsd be a NotiCatchert hívóazonosító és spamszűrő alkalmazásként."
+      "note": "A hívásriasztások akkor működnek, ha a NotiCatchert állítod be hívóazonosító és spamszűrő alkalmazásként."
     },
     "steps": {
       "title": "Ennyi az egész",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "A következő fontos üzenetről se maradj le",
-      "body": "Próbálj ki minden funkciót 7 napig ingyen. Fizetési módot sem kell megadnod.",
+      "body": "Az első 5 riasztásod ingyenes. Fizetési módot sem kell megadnod.",
       "privacy": "Az értesítések tartalmát a készülékeden vetjük össze a kulcsszavaiddal, és nem küldjük el a szervereinkre.",
       "play": "Letöltés a Google Play áruházból",
       "plans": "Csomagok megtekintése"

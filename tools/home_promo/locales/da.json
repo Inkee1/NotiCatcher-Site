@@ -85,7 +85,7 @@
           "after": ": Løn på 24.000,00 kr. er gået ind"
         }
       ],
-      "note": "Ubegrænsede alarmer fra finansapps og Telegram kræver Pro. Alarmer ved opkald virker, når du har indstillet NotiCatcher som din app til opkalds-id og spam."
+      "note": "Alarmer ved opkald virker, når du har valgt NotiCatcher som din app til opkalds-id og spam."
     },
     "steps": {
       "title": "Så nemt er det",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Fang den næste vigtige besked",
-      "body": "Prøv alle funktioner gratis i 7 dage. Du behøver ikke tilføje en betalingsmetode.",
+      "body": "Dine første 5 alarmer er gratis. Du behøver ikke tilføje en betalingsmetode.",
       "privacy": "Notifikationernes indhold sammenlignes med dine nøgleord på din enhed og sendes ikke til vores servere.",
       "play": "Hent på Google Play",
       "plans": "Se abonnementer"

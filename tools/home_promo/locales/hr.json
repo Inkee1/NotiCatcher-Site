@@ -85,7 +85,7 @@
           "after": ": primljena plaća od 3.200,00 €"
         }
       ],
-      "note": "Za neograničene alarme iz financijskih aplikacija i Telegrama potreban je paket Pro. Alarmi za pozive rade nakon što NotiCatcher postaviš kao aplikaciju za identifikaciju pozivatelja i neželjene pozive."
+      "note": "Alarmi za pozive rade kad postaviš NotiCatcher kao aplikaciju za identifikaciju pozivatelja i prepoznavanje neželjenih poziva."
     },
     "steps": {
       "title": "I to je to",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Ne propusti sljedeću važnu poruku",
-      "body": "Isprobaj sve značajke besplatno 7 dana. Ne trebaš dodati način plaćanja.",
+      "body": "Prvih 5 alarma dobivaš besplatno. Ne trebaš dodati način plaćanja.",
       "privacy": "Obavijesti se uspoređuju s tvojim ključnim riječima na tvom uređaju, a njihov se sadržaj ne šalje na naše poslužitelje.",
       "play": "Preuzmi na Google Play",
       "plans": "Pogledaj pakete"

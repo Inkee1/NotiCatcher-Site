@@ -127,9 +127,8 @@ def violations(en, data):
             problems.append(f'emphasis "{case["emphasis"]}" must not start or end with spaces')
     checks = [
         ("quiet.body", "NotiCatcher"),
-        ("personas.note", "Pro"),
         ("personas.note", "NotiCatcher"),
-        ("cta.body", "7"),
+        ("cta.body", "5"),
         ("cta.play", "Google Play"),
         ("hero.outro", "NotiCatcher"),
     ]
@@ -158,9 +157,9 @@ def build_prompt(language, en, ko, feedback, existing=None):
         "- 'app' fields are the app name shown on a notification. Keep Slack and Telegram as they are. Replace WhatsApp with the",
         "  messenger most people use in this language's main market (for example LINE, WhatsApp, Viber, Zalo); generic names such as",
         "  Shopping, Group chat, News, Game, Phone, Messages, Bank should be translated as the short labels a phone would show.",
-        "- Keep these unchanged: NotiCatcher, Pro, Google Play, Slack, Telegram, BTC.",
-        "- Do not add or remove features, claims, numbers, or conditions. Facts: 7-day free trial with every feature, no payment method",
-        "  needed; unlimited alarms from financial apps and Telegram need the Pro plan; caller alarms need NotiCatcher set as the caller",
+        "- Keep these unchanged: NotiCatcher, Google Play, Slack, Telegram, BTC.",
+        "- Do not add or remove features, claims, numbers, or conditions. Facts: the first 5 alarms are free, no payment method",
+        "  needed; caller alarms need NotiCatcher set as the caller",
         "  ID and spam app; matching happens on the device and notification content is not sent to servers.",
         "- No emoji, no ALL CAPS words, no superlatives such as 'best' or '#1'.",
         "- hero.badge is a short question shown in a small pill above the main headline; keep it short.",
@@ -196,7 +195,8 @@ def run_codex(prompt, schema_path, workdir):
     codex = shutil.which("codex.cmd") or shutil.which("codex")
     out_file = pathlib.Path(workdir) / "last.json"
     cmd = [
-        codex, "exec", "--skip-git-repo-check", "--ephemeral", "-s", "read-only",
+        codex, "exec", "-m", "gpt-6.2-astra", "-c", 'model_reasoning_effort="high"',
+        "--skip-git-repo-check", "--ephemeral", "-s", "read-only",
         "-C", str(workdir), "--output-schema", str(schema_path), "-o", str(out_file), "-",
     ]
     proc = subprocess.run(cmd, input=prompt.encode("utf-8"), capture_output=True, timeout=420)

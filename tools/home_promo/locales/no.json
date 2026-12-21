@@ -85,7 +85,7 @@
           "after": ": Lønn på 32 000,00 kr er kommet inn på konto"
         }
       ],
-      "note": "Du trenger Pro-abonnementet for ubegrensede alarmer fra finansapper og Telegram. Alarmer for anrop fungerer når du har valgt NotiCatcher som app for anrops-ID og spam."
+      "note": "Alarmer for anrop fungerer når du har valgt NotiCatcher som app for anrops-ID og spam."
     },
     "steps": {
       "title": "Så enkelt er det",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Få med deg det neste som betyr noe",
-      "body": "Prøv alle funksjonene gratis i 7 dager. Du trenger ikke å legge inn noen betalingsmåte.",
+      "body": "De første 5 alarmene dine er gratis. Du trenger ikke å legge inn noen betalingsmåte.",
       "privacy": "Varselinnholdet sammenlignes med nøkkelordene dine på enheten din og sendes ikke til serverne våre.",
       "play": "Last ned på Google Play",
       "plans": "Se abonnementer"

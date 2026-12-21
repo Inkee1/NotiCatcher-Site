@@ -106,7 +106,7 @@
           "after": ": $3,200.00 salary received"
         }
       ],
-      "note": "Unlimited alarms from financial apps and Telegram need the Pro plan. Caller alarms work after you set NotiCatcher as your caller ID and spam app."
+      "note": "Caller alarms work after you set NotiCatcher as your caller ID and spam app."
     },
     "steps": {
       "title": "That's all it takes",
@@ -121,7 +121,7 @@
     },
     "cta": {
       "title": "Don't miss the next one that matters",
-      "body": "Try every feature free for 7 days. No payment method needed.",
+      "body": "Your first 5 alarms are free. No payment method needed.",
       "privacy": "Notifications are compared with your keywords on your device and are not sent to our servers.",
       "play": "Get it on Google Play",
       "plans": "See plans"
@@ -233,7 +233,7 @@
           "after": "] 급여 3,200,000원이 들어왔어요"
         }
       ],
-      "note": "금융 앱·텔레그램 알람을 제한 없이 받으려면 Pro 요금제가 필요해요. 전화 알람은 NotiCatcher를 발신자 번호 및 스팸 앱으로 설정하면 동작해요."
+      "note": "전화 알람은 NotiCatcher를 발신자 번호 및 스팸 앱으로 설정하면 동작해요."
     },
     "steps": {
       "title": "사용법은 이게 전부예요",
@@ -248,7 +248,7 @@
     },
     "cta": {
       "title": "다음 중요한 연락은 놓치지 마세요",
-      "body": "7일 동안 모든 기능을 무료로 써 보세요. 결제 수단 등록은 필요 없어요.",
+      "body": "처음 5번의 알람은 무료예요. 결제 수단 등록은 필요 없어요.",
       "privacy": "알림 내용은 기기 안에서만 키워드와 비교되고, 서버로 전송되지 않아요.",
       "play": "Google Play에서 받기",
       "plans": "요금제 보기"

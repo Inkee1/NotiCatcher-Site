@@ -85,7 +85,7 @@
           "after": ": výplata 3 200,00 € pripísaná na účet"
         }
       ],
-      "note": "Na neobmedzené alarmy z finančných aplikácií a Telegramu potrebujete plán Pro. Alarmy pri hovoroch fungujú po nastavení NotiCatcher ako aplikácie na identifikáciu volajúceho a ochranu pred spamom."
+      "note": "Alarmy pri hovoroch začnú fungovať, keď si NotiCatcher nastavíte ako aplikáciu na identifikáciu volajúceho a ochranu pred spamom."
     },
     "steps": {
       "title": "To je celé",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Nezmeškajte ďalšiu dôležitú správu",
-      "body": "Vyskúšajte všetky funkcie na 7 dní zadarmo. Bez zadávania platobných údajov.",
+      "body": "Prvých 5 alarmov máte zadarmo. Nemusíte pridávať žiadny spôsob platby.",
       "privacy": "Obsah upozornení sa porovnáva s vašimi kľúčovými slovami priamo vo vašom zariadení a neposiela sa na naše servery.",
       "play": "Stiahnuť z Google Play",
       "plans": "Pozrieť plány"

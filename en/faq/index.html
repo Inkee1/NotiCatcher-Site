@@ -208,26 +208,18 @@
         },
         {
           "@type": "Question",
-          "name": "What are \"Financial & Telegram\" apps?",
+          "name": "First 5 alarms free, then 1 free every week",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "These include crypto exchanges (Binance, Bybit, Coinbase, etc.), trading platforms (TradingView, Robinhood, etc.), wallet apps (MetaMask, Trust Wallet, etc.), and Telegram. You can view the full list on the Pricing page."
+            "text": "Your first 5 loud alarms are free. After that, 1 free alarm is added every Monday. An unused alarm does not carry over to the next week. Test alarms, and alarms that ring within 5 minutes after an alarm, are not counted. No payment method or automatic charge. To count free alarms per device, we send a hashed device identifier and store the start date and usage counts. Alarms ring without an internet connection, and usage counts are sent once you are connected. Notification text and keywords stay on your device."
           }
         },
         {
           "@type": "Question",
-          "name": "7 days free, without a subscription",
+          "name": "Unlimited loud alarms",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use all keyword alarms free for 7 days. After that, 1 alarm every 24 hours stays free. An unused alarm does not carry over. No payment method or automatic charge. To prevent repeat trials, we send a hashed device identifier and store trial dates and usage counts. An internet connection is needed to start or restore the trial and to authorize the free alarm. Notification text and keywords stay on your device."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Basic / Pro",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Unlimited keyword alarms for general apps, except notifications with restricted keywords. Financial apps, Telegram, and notifications with restricted keywords share 1 free alarm every 24 hours. Unlimited keyword alarms for all apps, including financial apps and Telegram. Choose a monthly or annual subscription. Prices vary by country and billing currency. Check the app's purchase screen for your price and available offers before paying. Basic / Pro"
+            "text": "Unlimited loud alarms from every app. The number of alarms is the only difference from the free plan; every feature is the same. Choose a monthly or annual subscription, or a one-time lifetime purchase. Prices vary by country and billing currency. Check the app's purchase screen for your price and available offers before paying. Unlimited loud alarms"
           }
         },
         {
@@ -259,7 +251,7 @@
           "name": "Privacy policy",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "To prevent repeat trials, we send a hashed device identifier and store trial dates and usage counts. An internet connection is needed to start or restore the trial and to authorize the free alarm. Notification text and keywords stay on your device."
+            "text": "To count free alarms per device, we send a hashed device identifier and store the start date and usage counts. Alarms ring without an internet connection, and usage counts are sent once you are connected. Notification text and keywords stay on your device."
           }
         }
       ]
@@ -362,24 +354,15 @@ location.replace(u.toString());
 <p>A keyword catch occurs when NotiCatcher detects a notification containing your configured keywords and triggers an alarm. Each successful detection counts as one catch.</p>
 </div>
 </div>
-<div class="faq-item">
-<button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
-                What are "Financial &amp; Telegram" apps?
-                <i class="bx bx-chevron-down"></i>
-</button>
-<div class="faq-answer">
-<p>These include crypto exchanges (Binance, Bybit, Coinbase, etc.), trading platforms (TradingView, Robinhood, etc.), wallet apps (MetaMask, Trust Wallet, etc.), and Telegram. You can view the full list on the <a href="/en/price/" style="color: var(--primary);">Pricing page</a>.</p>
+<div class="faq-item" data-v2="free">
+<button class="faq-question" onclick="this.parentElement.classList.toggle('open')">First 5 alarms free, then 1 free every week<i class="bx bx-chevron-down"></i></button>
+<div class="faq-answer"><p>Your first 5 loud alarms are free. After that, 1 free alarm is added every Monday. An unused alarm does not carry over to the next week. Test alarms, and alarms that ring within 5 minutes after an alarm, are not counted. No payment method or automatic charge. To count free alarms per device, we send a hashed device identifier and store the start date and usage counts. Alarms ring without an internet connection, and usage counts are sent once you are connected. Notification text and keywords stay on your device.</p></div>
 </div>
+<div class="faq-item" data-v2="paid">
+<button class="faq-question" onclick="this.parentElement.classList.toggle('open')">Unlimited loud alarms<i class="bx bx-chevron-down"></i></button>
+<div class="faq-answer"><p>Unlimited loud alarms from every app. The number of alarms is the only difference from the free plan; every feature is the same. Choose a monthly or annual subscription, or a one-time lifetime purchase. Prices vary by country and billing currency. Check the app's purchase screen for your price and available offers before paying.</p><p><a href="/en/price/">Unlimited loud alarms</a></p></div>
 </div>
-<div class="faq-item">
-<button class="faq-question" onclick="this.parentElement.classList.toggle('open')">7 days free, without a subscription<i class="bx bx-chevron-down"></i></button>
-<div class="faq-answer"><p>Use all keyword alarms free for 7 days. After that, 1 alarm every 24 hours stays free. An unused alarm does not carry over. No payment method or automatic charge. To prevent repeat trials, we send a hashed device identifier and store trial dates and usage counts. An internet connection is needed to start or restore the trial and to authorize the free alarm. Notification text and keywords stay on your device.</p></div>
-</div>
-<div class="faq-item">
-<button class="faq-question" onclick="this.parentElement.classList.toggle('open')">Basic / Pro<i class="bx bx-chevron-down"></i></button>
-<div class="faq-answer"><p>Unlimited keyword alarms for general apps, except notifications with restricted keywords. Financial apps, Telegram, and notifications with restricted keywords share 1 free alarm every 24 hours. Unlimited keyword alarms for all apps, including financial apps and Telegram. Choose a monthly or annual subscription. Prices vary by country and billing currency. Check the app's purchase screen for your price and available offers before paying.</p><p><a href="/en/price/">Basic / Pro</a></p></div>
-</div>
-<div class="faq-item">
+<div class="faq-item" data-v2="manage">
 <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">Usage and subscription<i class="bx bx-chevron-down"></i></button>
 <div class="faq-answer"><p>Continue cancellation in Google Play. Existing web subscribers can get a one-time transfer code from the website and paste it here. Your current subscription and cancellation method stay the same.</p></div>
 </div>
@@ -402,9 +385,9 @@ location.replace(u.toString());
 <p>NotiCatcher is currently available on Android via Google Play Store. iOS support is planned for the future.</p>
 </div>
 </div>
-<div class="faq-item">
+<div class="faq-item" data-v2="privacy">
 <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">Privacy policy<i class="bx bx-chevron-down"></i></button>
-<div class="faq-answer"><p>To prevent repeat trials, we send a hashed device identifier and store trial dates and usage counts. An internet connection is needed to start or restore the trial and to authorize the free alarm. Notification text and keywords stay on your device.</p></div>
+<div class="faq-answer"><p>To count free alarms per device, we send a hashed device identifier and store the start date and usage counts. Alarms ring without an internet connection, and usage counts are sent once you are connected. Notification text and keywords stay on your device.</p></div>
 </div>
 </div>
 <div class="contact-section"></div>

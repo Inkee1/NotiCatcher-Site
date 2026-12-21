@@ -85,7 +85,7 @@
           "after": " : salaire de 3 200,00 € reçu"
         }
       ],
-      "note": "Le forfait Pro est nécessaire pour recevoir des alarmes sans limite depuis les applications financières et Telegram. Les alarmes d’appel fonctionnent une fois NotiCatcher défini comme application d’identification des appels et de protection antispam."
+      "note": "Pour que les alarmes d’appel fonctionnent, choisissez NotiCatcher comme application d’identification des appels et de protection antispam."
     },
     "steps": {
       "title": "C’est aussi simple que ça",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Gardez une oreille sur l’essentiel",
-      "body": "Essayez toutes les fonctionnalités gratuitement pendant 7 jours. Aucun moyen de paiement à renseigner.",
+      "body": "Vos 5 premières alarmes sont gratuites. Aucun moyen de paiement à renseigner.",
       "privacy": "Le contenu des notifications est comparé à vos mots-clés sur votre appareil et n’est pas envoyé à nos serveurs.",
       "play": "Télécharger sur Google Play",
       "plans": "Voir les forfaits"

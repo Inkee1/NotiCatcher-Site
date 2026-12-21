@@ -85,7 +85,7 @@
           "after": ": výplata 72 000 Kč"
         }
       ],
-      "note": "Pro neomezený počet alarmů z finančních aplikací a Telegramu potřebujete tarif Pro. Alarmy při příchozích hovorech fungují po nastavení NotiCatcher jako aplikace pro identifikaci volajícího a ochranu před spamem."
+      "note": "Aby alarmy při příchozích hovorech fungovaly, nastavte si NotiCatcher jako aplikaci pro identifikaci volajícího a ochranu před spamem."
     },
     "steps": {
       "title": "Stačí jen tohle",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Ať vám příště nic důležitého neunikne",
-      "body": "Vyzkoušejte všechny funkce na 7 dní zdarma. Bez zadávání platebních údajů.",
+      "body": "Prvních 5 alarmů máte zdarma. Nemusíte zadávat žádné platební údaje.",
       "privacy": "Obsah oznámení se porovnává s vašimi klíčovými slovy přímo ve vašem zařízení a neodesílá se na naše servery.",
       "play": "Stáhnout z Google Play",
       "plans": "Prohlédnout tarify"

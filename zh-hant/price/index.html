@@ -478,7 +478,7 @@
   ]
 }</script>
 <!-- noticatcher-structured-data:end -->
-<style id="subscription-v2-style">.price-card{display:flex;flex-direction:column}.price-card p{line-height:1.65}.price-card .btn{margin-top:auto;align-self:flex-start}.pricing-grid{align-items:stretch}</style></head>
+<style id="subscription-v2-style">.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:920px;align-items:stretch}@media (max-width:720px){.pricing-grid{grid-template-columns:minmax(0,1fr)}}.price-card{display:flex;flex-direction:column}.price-card h2{font-size:1.3rem;line-height:1.35;margin:.35rem 0 1rem;text-wrap:balance}.price-card .card-body{flex:1}.price-card p{line-height:1.65;color:var(--text-muted);font-size:.95rem}.price-card p+p{margin-top:.9rem}.price-card .card-fine{font-size:.82rem}.plan-options{list-style:none;margin:1.25rem 0 0;border-top:1px solid var(--border-light)}.plan-options li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.2rem 1rem;padding:.8rem 0;border-bottom:1px solid var(--border-light);font-weight:600}.plan-options small{font-weight:400;font-size:.85rem;color:var(--text-muted)}.plan-options .plan-trial{color:#fbbf24}.price-card .btn{margin-top:1.75rem;align-self:flex-start}.pricing-header p{max-width:44rem;margin-inline:auto;line-height:1.65;color:var(--text-muted)}.pricing-header .release-pending-v2{margin-top:1.25rem;color:var(--text-main)}:lang(ko) .pricing-header,:lang(ko) .price-card{word-break:keep-all}</style></head>
 <body>
 <div class="bg-glow"></div>
 <nav class="navbar">
@@ -499,44 +499,11 @@
 <div class="pricing-header">
 <i class="bx bxs-check-shield"></i>
 <h1>不再錯過重要通知</h1>
-<p>可選擇按月或按年訂閱。價格因國家及付款幣別而異。付款前，請在 App 內購買頁面查看實際價格及適用優惠。</p><p class="release-pending-v2" role="status" style="border:1px solid #f59e0b;padding:1rem;border-radius:12px;">這些計劃將在下一次應用程式更新時提供。檢查 Google Play 以了解目前適用於您的條款。</p></div>
+<p dir="auto">可選擇月繳或年繳訂閱，也可一次付費購買終身方案。價格因國家及付款幣別而異。付款前，請在 App 內購買頁面查看實際價格及適用優惠。</p><p class="release-pending-v2" dir="auto" role="status" style="border:1px solid #f59e0b;padding:1rem;border-radius:12px;">這些計劃將在下一次應用程式更新時提供。檢查 Google Play 以了解目前適用於您的條款。</p></div>
 <!-- Pricing Cards -->
-<div class="pricing-grid"><div class="price-card free-tier"><div class="card-tier">Free</div><h2>7 天免費，無需訂閱</h2><p>7 天使用所有功能，然後每 24 小時總共 1 個警報。沒有自動付款。</p><p>為了防止重複試用，我們發送雜湊設備識別碼並儲存試用日期和使用計數。需要網路連線才能開始或恢復試用以及授權免費鬧鐘。通知文字和關鍵字保留在您的裝置上。</p><a class="btn btn-glass" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">在 Google Play 上取得</a></div><div class="price-card special"><div class="card-tier">Basic</div><p>一般應用程式的關鍵字鬧鐘不限次數，但包含受限詞的通知除外。金融應用程式、Telegram 和包含受限詞的通知共用每 24 小時 1 次免費鬧鐘。</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">在 Google Play 上取得</a></div><div class="price-card recommended"><div class="card-tier">Pro</div><p>所有應用程式的關鍵字警報均不限次數，包括金融應用程式和 Telegram。</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">在 Google Play 上取得</a></div></div>
+<div class="pricing-grid"><article class="price-card free-tier"><div class="card-tier">Free</div><h2 dir="auto">前 5 次免費，之後每週免費 1 次</h2><div class="card-body"><p dir="auto">前 5 次實際響起的強力鬧鈴免費。用完 5 次後，每週一還會補上 1 次免費鬧鈴。當週沒用到的次數不會累計到下週。測試鬧鈴，以及鬧鈴響起後 5 分鐘內接著響起的鬧鈴，都不計入次數。不需要登錄付款方式，也不會自動扣款。</p><p class="card-fine" dir="auto">為了依裝置計算免費次數，我們會傳送經雜湊處理的裝置識別碼，並儲存開始日期與使用次數。沒有網路連線時鬧鈴也會響，使用次數會在連線後傳送。通知內容和關鍵字只會保存在您的裝置上。</p></div><a class="btn btn-glass" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">在 Google Play 上取得</a></article><article class="price-card recommended"><div class="card-tier">Pro</div><h2 dir="auto">強力鬧鈴不限次數</h2><div class="card-body"><p dir="auto">所有 App 的通知都能觸發強力鬧鈴，次數不限。與免費版的差別只有鬧鈴次數，所有功能都相同。</p><ul class="plan-options" dir="auto"><li><span>月繳</span></li><li><span>年繳</span><small class="plan-trial">7 天免費試用</small></li><li><span>終身方案</span><small>一次付費，永久使用</small></li></ul></div><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">在 Google Play 上取得</a></article></div>
 <!-- App Category Note -->
-<div class="app-note" style="margin-top: 3rem;">
-<div class="app-note-box">
-<div>
-<p><strong>一般 App</strong>＝除金融／加密貨幣相關 App 與 Telegram 以外的任何 App。<br/> <strong>金融 &amp; Telegram App</strong>＝交易平台、加密貨幣交易所、錢包 App，以及 Telegram。</p>
-<button class="restricted-apps-btn" onclick="document.getElementById('apps-modal').classList.add('active')"><i class="bx bx-list-ul"></i> 檢視受限制 App 清單<br/>(金融 &amp; Telegram)</button>
-</div>
-</div>
-</div>
 <!-- Restricted Apps Modal -->
-<div class="modal-overlay" id="apps-modal">
-<div class="modal-content">
-<div class="modal-header">
-<h3><i class="bx bxs-shield-alt-2"></i> 受限制的 App<br/>(金融 &amp; Telegram)</h3>
-<button class="modal-close" onclick="document.getElementById('apps-modal').classList.remove('active')">×</button>
-</div>
-<div class="modal-body">
-<p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem; line-height: 1.5;">7 天使用所有功能，然後每 24 小時總共 1 個警報。沒有自動付款。 一般應用程式的關鍵字鬧鐘不限次數，但包含受限詞的通知除外。金融應用程式、Telegram 和包含受限詞的通知共用每 24 小時 1 次免費鬧鐘。 所有應用程式的關鍵字警報均不限次數，包括金融應用程式和 Telegram。</p>
-<div class="app-category">通訊</div>
-<div class="app-list"><span>Telegram</span></div>
-<div class="app-category">加密貨幣交易所（主要）</div>
-<div class="app-list"><span>TradingView</span><span>Binance</span><span>Bybit</span><span>OKX</span> <span>Coinbase</span><span>Crypto.com</span><span>Kraken</span><span>KuCoin</span> <span>Gate</span><span>MEXC</span><span>Bitget</span><span>HTX</span> <span>Bitfinex</span><span>Bitstamp</span><span>Gemini</span><span>CoinEx</span> <span>Phemex</span><span>BingX</span><span>Pionex</span><span>Kraken Pro</span></div>
-<div class="app-category">加密貨幣交易所與工具</div>
-<div class="app-list"><span>BitMart</span><span>WhiteBIT</span><span>LBank</span><span>WOO X</span> <span>CoinW</span><span>ProBit Global</span><span>XT.com</span><span>Poloniex</span> <span>Coinigy</span><span>TabTrader</span><span>CoinGlass</span><span>Pionex.US</span> <span>Bitsgap</span><span>Cryptohopper</span><span>GoodCrypto</span><span>WunderTrading</span> <span>WEEX</span><span>Bitpanda</span><span>Bitvavo</span><span>CoinMarketCap</span> <span>CoinGecko</span><span>CoinStats</span><span>Delta by eToro</span><span>CoinTracker</span> <span>Coinpanda</span><span>unchain.app</span><span>Investing.com Crypto</span><span>Crypto Price Alert</span> <span>CryptoRank</span><span>The Crypto App</span><span>Delta Exchange</span><span>Coindisco</span> <span>Edge Wallet</span><span>Crypto Market Cap</span><span>Bitcoin Chart Widget</span><span>CryptoCharts Widget</span> <span>KuCoin Info</span><span>BBX</span><span>Coin Book</span><span>Wealthica</span> <span>Finary</span><span>Trade Republic</span><span>Revolut</span> <span>Crypto Signals (Fortune Traders)</span> <span>Crypto Coin Check</span><span>Bitcoin Crypto News</span> <span>DOPAMINE Crypto</span><span>PayPal</span><span>Bitsnapp Portfolio</span><span>Coin Plaza (KR)</span></div>
-<div class="app-category">國際股票與外匯經紀商</div>
-<div class="app-list">
-<span>IBKR Mobile</span><span>Schwab Mobile</span><span>thinkorswim</span><span>Fidelity Investments</span><span>E*TRADE</span><span>Trading 212</span><span>XTB</span><span>DEGIRO</span><span>moomoo</span><span>Zerodha Kite</span><span>Upstox</span><span>Groww</span><span>Angel One</span><span>MetaTrader 4</span><span>MetaTrader 5</span><span>cTrader</span><span>OANDA</span>
-</div>
-<div class="app-category">區域交易所</div>
-<div class="app-list"><span>Upbit</span><span>Upbit Global</span><span>Bithumb</span><span>Coinone</span> <span>Korbit</span><span>Coincheck</span><span>bitFlyer</span><span>bitbank</span> <span>GMO Coin</span><span>OKCoin Japan (OKJ)</span><span>CoinDCX</span><span>CoinDCX Pro</span> <span>WazirX</span><span>CoinSwitch</span><span>ZebPay</span><span>Delta Exchange India</span> <span>BtcTurk</span><span>Paribu</span><span>Binance TR</span><span>CoinTR</span> <span>Indodax</span><span>Tokocrypto</span><span>Coins (PH/TH)</span><span>Bitkub</span> <span>Mercado Bitcoin</span><span>Bitso</span><span>Bitybank</span><span>Yellow Card</span> <span>VALR</span><span>Luno</span><span>NDAX</span><span>Coinsquare (Canada)</span> <span>CoinSpot</span><span>Independent Reserve</span><span>Bitcoin.com.au</span><span>Swyftx</span> <span>WhiteBIT TR</span><span>WhiteBIT GE</span><span>GOPAX</span><span>Coinhako</span> <span>Pintu</span><span>BtcTurk Hisse</span><span>Newton (Canada)</span><span>Shakepay (Canada)</span> <span>CoinJar</span><span>Bitbns</span><span>Bitbns Pay</span> <span>Robinhood</span><span>Webull</span><span>eToro</span></div>
-<div class="app-category">錢包</div>
-<div class="app-list"><span>MetaMask</span><span>Trust Wallet</span><span>Phantom</span><span>OKX Wallet</span> <span>Base（Coinbase Wallet）</span><span>Rainbow</span><span>Exodus</span><span>Ledger Live</span> <span>Trezor Suite</span><span>Tangem</span><span>SafePal</span><span>imToken</span> <span>TokenPocket</span><span>Zerion</span><span>Safe{Wallet}</span><span>Coin Wallet（Coin.Space）</span> <span>FoxWallet</span><span>Leather</span></div>
-</div>
-</div>
-</div>
 <!-- Checkout Overlay -->
 <script defer="" src="js/lang-widget.js"></script>
 <footer id="wisesignal-legal-footer" style="margin-top: 4rem; padding: 3rem 5% 2.5rem; color: rgba(148,163,184,0.90); font-size: 0.82rem; line-height: 1.7; text-align: center;">

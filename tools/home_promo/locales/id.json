@@ -85,7 +85,7 @@
           "after": ": gaji sebesar Rp3.200.000 telah diterima"
         }
       ],
-      "note": "Alarm tanpa batas dari aplikasi keuangan dan Telegram memerlukan paket Pro. Alarm panggilan berfungsi setelah kamu mengatur NotiCatcher sebagai aplikasi ID penelepon dan spam."
+      "note": "Agar alarm panggilan berfungsi, pilih NotiCatcher sebagai aplikasi untuk mengenali penelepon dan mendeteksi spam."
     },
     "steps": {
       "title": "Semudah itu",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Jangan lewatkan kabar penting berikutnya",
-      "body": "Coba semua fitur gratis selama 7 hari. Tanpa perlu metode pembayaran.",
+      "body": "5 alarm pertamamu gratis. Kamu tidak perlu menambahkan metode pembayaran.",
       "privacy": "Isi notifikasi dicocokkan dengan kata kuncimu di perangkatmu dan tidak dikirim ke server kami.",
       "play": "Unduh di Google Play",
       "plans": "Lihat paket"

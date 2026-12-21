@@ -1,4 +1,4 @@
-"""Check regional-price guidance, plan benefits and legacy management access."""
+"""Check regional-price guidance, the free allowance, the paid plan and legacy management access."""
 import json
 import re
 import subprocess
@@ -27,13 +27,19 @@ for path in root.glob('*/price/index.html'):
     lang = path.parent.parent.name
     if lang != 'en':
         # These full disclosures previously fell back to English in localized copy.
-        for key in ('v2TrialBody', 'v2IntroEligibility'):
+        for key in ('v2TrialBody', 'v2UnlimitedBenefits'):
             assert copy[lang][key] != copy['en'][key], (lang, key, 'untranslated disclosure')
     soup = BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
     visible = soup.get_text(' ', strip=True)
     check_no_fixed_prices(soup, lang + '/price')
-    assert len(soup.select('.price-card')) == 3, lang
-    assert copy[lang]['v2FreeBenefits'] in visible, lang
+    assert [card.select_one('.card-tier').get_text(strip=True) for card in soup.select('.price-card')] == ['Free', 'Pro'], lang
+    free, paid = (card.get_text(' ', strip=True) for card in soup.select('.price-card'))
+    assert copy[lang]['v2TrialTitle'] in free and copy[lang]['v2TrialBody'] in free, (lang, 'free allowance')
+    assert copy[lang]['paidState'] in paid and copy[lang]['v2UnlimitedBenefits'] in paid, (lang, 'paid benefits')
+    for key in ('v2MonthlyLabel', 'v2AnnualLabel', 'planTrialBadge', 'planLifetime', 'planLifetimeNote'):
+        assert copy[lang][key] in paid, (lang, key)
+    # Every app is treated the same: no tier names or restricted-app lists remain.
+    assert not soup.select('.app-note, #apps-modal') and 'Basic' not in visible and 'Telegram' not in visible, (lang, 'old tiers')
     assert copy[lang]['v2DataNotice'] in visible, (lang, 'price privacy notice')
     assert copy[lang]['v2ReferencePrice'] in visible, lang
     if not policy.get('playReleaseReady', False):
@@ -41,15 +47,14 @@ for path in root.glob('*/price/index.html'):
     assert not soup.select('.btn-buy, #btn-basic-cta, #btn-pro-cta'), lang
     assert 'notiCreateCheckoutSession' not in str(soup), lang
     assert soup.select_one('link[rel="canonical"]'), lang
-    for name in policy['plans']:
-        card = next(card for card in soup.select('.price-card') if card.select_one('.card-tier').get_text(strip=True) == name.title())
-        assert copy[lang]['v2ProBenefits' if name == 'pro' else 'v2BasicBenefits'] in card.get_text(' ', strip=True), (lang, name, 'benefits')
     for link in soup.select('.pricing-grid a'):
         assert link['href'] == 'https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher', lang
     faq = BeautifulSoup((path.parent.parent/'faq/index.html').read_text(encoding='utf-8'), 'html.parser')
     check_no_fixed_prices(faq, lang + '/faq')
     faq_text = faq.get_text(' ', strip=True)
-    for key in ('v2TrialTitle', 'v2TrialBody', 'v2DataNotice', 'v2BasicBenefits', 'v2ProBenefits', 'v2ReferencePrice'):
+    assert 'Basic' not in faq_text and not faq.select('.faq-item[data-v2="restricted"]'), (lang, 'faq old tiers')
+    assert len(faq.select('.faq-item')) == 7, (lang, 'faq items')
+    for key in ('v2TrialTitle', 'v2TrialBody', 'v2DataNotice', 'paidState', 'v2UnlimitedBenefits', 'v2ReferencePrice'):
         assert copy[lang][key] in faq_text, (lang, 'faq', key)
     legacy = BeautifulSoup((path.parent.parent/'myinfo/index.html').read_text(encoding='utf-8'), 'html.parser')
     assert legacy.select_one('#generate-transfer-v2'), lang

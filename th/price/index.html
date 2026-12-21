@@ -478,7 +478,7 @@
   ]
 }</script>
 <!-- noticatcher-structured-data:end -->
-<style id="subscription-v2-style">.price-card{display:flex;flex-direction:column}.price-card p{line-height:1.65}.price-card .btn{margin-top:auto;align-self:flex-start}.pricing-grid{align-items:stretch}</style></head>
+<style id="subscription-v2-style">.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:920px;align-items:stretch}@media (max-width:720px){.pricing-grid{grid-template-columns:minmax(0,1fr)}}.price-card{display:flex;flex-direction:column}.price-card h2{font-size:1.3rem;line-height:1.35;margin:.35rem 0 1rem;text-wrap:balance}.price-card .card-body{flex:1}.price-card p{line-height:1.65;color:var(--text-muted);font-size:.95rem}.price-card p+p{margin-top:.9rem}.price-card .card-fine{font-size:.82rem}.plan-options{list-style:none;margin:1.25rem 0 0;border-top:1px solid var(--border-light)}.plan-options li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.2rem 1rem;padding:.8rem 0;border-bottom:1px solid var(--border-light);font-weight:600}.plan-options small{font-weight:400;font-size:.85rem;color:var(--text-muted)}.plan-options .plan-trial{color:#fbbf24}.price-card .btn{margin-top:1.75rem;align-self:flex-start}.pricing-header p{max-width:44rem;margin-inline:auto;line-height:1.65;color:var(--text-muted)}.pricing-header .release-pending-v2{margin-top:1.25rem;color:var(--text-main)}:lang(ko) .pricing-header,:lang(ko) .price-card{word-break:keep-all}</style></head>
 <body>
 <div class="bg-glow"></div>
 <nav class="navbar">
@@ -499,44 +499,11 @@
 <div class="pricing-header">
 <i class="bx bxs-check-shield"></i>
 <h1>ไม่พลาดสิ่งสำคัญอีกต่อไป</h1>
-<p>เลือกการสมัครสมาชิกรายเดือนหรือรายปี ราคาแตกต่างกันตามประเทศและสกุลเงินที่ใช้ชำระ ตรวจสอบราคาและข้อเสนอที่คุณใช้ได้ในหน้าจอซื้อภายในแอปก่อนชำระเงิน</p><p class="release-pending-v2" role="status" style="border:1px solid #f59e0b;padding:1rem;border-radius:12px;">แผนเหล่านี้จะพร้อมใช้งานในการอัปเดตแอปครั้งถัดไป ตรวจสอบ Google Play เพื่อดูข้อกำหนดที่คุณสามารถใช้ได้ในปัจจุบัน</p></div>
+<p dir="auto">เลือกสมัครสมาชิกรายเดือนหรือรายปี หรือซื้อสิทธิ์ใช้งานตลอดชีพแบบจ่ายครั้งเดียว ราคาแตกต่างกันตามประเทศและสกุลเงินที่ใช้ชำระ ตรวจสอบราคาและข้อเสนอที่คุณใช้ได้ในหน้าจอซื้อภายในแอปก่อนชำระเงิน</p><p class="release-pending-v2" dir="auto" role="status" style="border:1px solid #f59e0b;padding:1rem;border-radius:12px;">แผนเหล่านี้จะพร้อมใช้งานในการอัปเดตแอปครั้งถัดไป ตรวจสอบ Google Play เพื่อดูข้อกำหนดที่คุณสามารถใช้ได้ในปัจจุบัน</p></div>
 <!-- Pricing Cards -->
-<div class="pricing-grid"><div class="price-card free-tier"><div class="card-tier">Free</div><h2>ฟรี 7 วันโดยไม่ต้องสมัครสมาชิก</h2><p>7 วันพร้อมคุณสมบัติทั้งหมด จากนั้นปลุก 1 ครั้งทุก 24 ชั่วโมง ไม่มีการชำระเงินอัตโนมัติ</p><p>เพื่อป้องกันการทดลองซ้ำ เราจะส่งตัวระบุอุปกรณ์ที่แฮชและจัดเก็บวันที่ทดลองใช้งานและจำนวนการใช้งาน จำเป็นต้องมีการเชื่อมต่ออินเทอร์เน็ตเพื่อเริ่มหรือกู้คืนการทดลองใช้ และเพื่ออนุญาตการเตือนฟรี ข้อความแจ้งเตือนและคำสำคัญจะยังคงอยู่ในอุปกรณ์ของคุณ</p><a class="btn btn-glass" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">รับมันบน Google Play</a></div><div class="price-card special"><div class="card-tier">Basic</div><p>สัญญาณเตือนคำสำคัญไม่จำกัดสำหรับแอปทั่วไป ยกเว้นการแจ้งเตือนที่มีคำที่ถูกจำกัด แอปการเงิน Telegram และการแจ้งเตือนที่มีคำที่ถูกจำกัดใช้สิทธิ์สัญญาณเตือนฟรีร่วมกัน 1 ครั้งทุก 24 ชั่วโมง</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">รับมันบน Google Play</a></div><div class="price-card recommended"><div class="card-tier">Pro</div><p>การแจ้งเตือนคำหลักไม่จำกัดสำหรับแอปทั้งหมด รวมถึงแอปทางการเงินและ Telegram</p><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">รับมันบน Google Play</a></div></div>
+<div class="pricing-grid"><article class="price-card free-tier"><div class="card-tier">Free</div><h2 dir="auto">ฟรี 5 ครั้งแรก จากนั้นฟรีสัปดาห์ละ 1 ครั้ง</h2><div class="card-body"><p dir="auto">เสียงปลุกดังที่ดังจริง 5 ครั้งแรกใช้ได้ฟรี เมื่อใช้ครบ 5 ครั้งแล้ว จะได้เพิ่มฟรี 1 ครั้งทุกวันจันทร์ ครั้งที่ไม่ได้ใช้จะไม่ยกไปสัปดาห์ถัดไป เสียงปลุกทดสอบ และเสียงปลุกที่ดังต่อเนื่องภายใน 5 นาทีหลังเสียงปลุกครั้งก่อน จะไม่ถูกนับ ไม่ต้องเพิ่มวิธีชำระเงินและไม่มีการเรียกเก็บเงินอัตโนมัติ</p><p class="card-fine" dir="auto">เพื่อนับจำนวนครั้งที่ใช้ฟรีแยกตามอุปกรณ์ เราจะส่งค่าแฮชของตัวระบุอุปกรณ์ และจัดเก็บวันที่เริ่มใช้กับจำนวนครั้งที่ใช้ เสียงปลุกดังได้แม้ไม่ได้เชื่อมต่ออินเทอร์เน็ต และจำนวนครั้งที่ใช้จะถูกส่งเมื่อเชื่อมต่อแล้ว เนื้อหาการแจ้งเตือนและคีย์เวิร์ดจะเก็บไว้ในอุปกรณ์ของคุณ</p></div><a class="btn btn-glass" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">รับมันบน Google Play</a></article><article class="price-card recommended"><div class="card-tier">Pro</div><h2 dir="auto">เสียงปลุกดังไม่จำกัด</h2><div class="card-body"><p dir="auto">ใช้เสียงปลุกดังกับการแจ้งเตือนจากทุกแอปได้ไม่จำกัดครั้ง ทุกฟีเจอร์เหมือนกับแบบฟรี ต่างกันแค่จำนวนครั้งที่ปลุกได้</p><ul class="plan-options" dir="auto"><li><span>รายเดือน</span></li><li><span>รายปี</span><small class="plan-trial">ทดลองใช้ฟรี 7 วัน</small></li><li><span>ตลอดชีพ</span><small>จ่ายครั้งเดียว ใช้ได้ตลอด</small></li></ul></div><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.flutterflow.noticatcher">รับมันบน Google Play</a></article></div>
 <!-- App Category Note -->
-<div class="app-note" style="margin-top: 3rem;">
-<div class="app-note-box">
-<div>
-<p><strong>แอปทั่วไป</strong> = แอปใดๆ <em>ยกเว้น</em> แอปที่เกี่ยวกับการเงิน/คริปโต และ Telegram<br/> <strong>แอปการเงิน &amp; Telegram</strong> = แพลตฟอร์มเทรด, ตลาดแลกเปลี่ยนคริปโต, แอปวอลเล็ต และ Telegram</p>
-<button class="restricted-apps-btn" onclick="document.getElementById('apps-modal').classList.add('active')"><i class="bx bx-list-ul"></i> ดูรายชื่อแอปที่ถูกจำกัด<br/>(การเงิน &amp; Telegram)</button>
-</div>
-</div>
-</div>
 <!-- Restricted Apps Modal -->
-<div class="modal-overlay" id="apps-modal">
-<div class="modal-content">
-<div class="modal-header">
-<h3><i class="bx bxs-shield-alt-2"></i> แอปที่ถูกจำกัด<br/>(การเงิน &amp; Telegram)</h3>
-<button class="modal-close" onclick="document.getElementById('apps-modal').classList.remove('active')">×</button>
-</div>
-<div class="modal-body">
-<p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem; line-height: 1.5;">7 วันพร้อมคุณสมบัติทั้งหมด จากนั้นปลุก 1 ครั้งทุก 24 ชั่วโมง ไม่มีการชำระเงินอัตโนมัติ สัญญาณเตือนคำสำคัญไม่จำกัดสำหรับแอปทั่วไป ยกเว้นการแจ้งเตือนที่มีคำที่ถูกจำกัด แอปการเงิน Telegram และการแจ้งเตือนที่มีคำที่ถูกจำกัดใช้สิทธิ์สัญญาณเตือนฟรีร่วมกัน 1 ครั้งทุก 24 ชั่วโมง การแจ้งเตือนคำหลักไม่จำกัดสำหรับแอปทั้งหมด รวมถึงแอปทางการเงินและ Telegram</p>
-<div class="app-category">การส่งข้อความ</div>
-<div class="app-list"><span>Telegram</span></div>
-<div class="app-category">ตลาดแลกเปลี่ยนคริปโต (รายใหญ่)</div>
-<div class="app-list"><span>TradingView</span><span>Binance</span><span>Bybit</span><span>OKX</span> <span>Coinbase</span><span>Crypto.com</span><span>Kraken</span><span>KuCoin</span> <span>Gate</span><span>MEXC</span><span>Bitget</span><span>HTX</span> <span>Bitfinex</span><span>Bitstamp</span><span>Gemini</span><span>CoinEx</span> <span>Phemex</span><span>BingX</span><span>Pionex</span><span>Kraken Pro</span></div>
-<div class="app-category">กระดานเทรดคริปโตและเครื่องมือ</div>
-<div class="app-list"><span>BitMart</span><span>WhiteBIT</span><span>LBank</span><span>WOO X</span> <span>CoinW</span><span>ProBit Global</span><span>XT.com</span><span>Poloniex</span> <span>Coinigy</span><span>TabTrader</span><span>CoinGlass</span><span>Pionex.US</span> <span>Bitsgap</span><span>Cryptohopper</span><span>GoodCrypto</span><span>WunderTrading</span> <span>WEEX</span><span>Bitpanda</span><span>Bitvavo</span><span>CoinMarketCap</span> <span>CoinGecko</span><span>CoinStats</span><span>Delta by eToro</span><span>CoinTracker</span> <span>Coinpanda</span><span>unchain.app</span><span>Investing.com Crypto</span><span>Crypto Price Alert</span> <span>CryptoRank</span><span>The Crypto App</span><span>Delta Exchange</span><span>Coindisco</span> <span>Edge Wallet</span><span>Crypto Market Cap</span><span>Bitcoin Chart Widget</span><span>CryptoCharts Widget</span> <span>KuCoin Info</span><span>BBX</span><span>Coin Book</span><span>Wealthica</span> <span>Finary</span><span>Trade Republic</span><span>Revolut</span> <span>Crypto Signals (Fortune Traders)</span> <span>Crypto Coin Check</span><span>Bitcoin Crypto News</span> <span>DOPAMINE Crypto</span><span>PayPal</span><span>Bitsnapp Portfolio</span><span>Coin Plaza (KR)</span></div>
-<div class="app-category">โบรกเกอร์หุ้นและฟอเร็กซ์นานาชาติ</div>
-<div class="app-list">
-<span>IBKR Mobile</span><span>Schwab Mobile</span><span>thinkorswim</span><span>Fidelity Investments</span><span>E*TRADE</span><span>Trading 212</span><span>XTB</span><span>DEGIRO</span><span>moomoo</span><span>Zerodha Kite</span><span>Upstox</span><span>Groww</span><span>Angel One</span><span>MetaTrader 4</span><span>MetaTrader 5</span><span>cTrader</span><span>OANDA</span>
-</div>
-<div class="app-category">กระดานเทรดตามภูมิภาค</div>
-<div class="app-list"><span>Upbit</span><span>Upbit Global</span><span>Bithumb</span><span>Coinone</span> <span>Korbit</span><span>Coincheck</span><span>bitFlyer</span><span>bitbank</span> <span>GMO Coin</span><span>OKCoin Japan (OKJ)</span><span>CoinDCX</span><span>CoinDCX Pro</span> <span>WazirX</span><span>CoinSwitch</span><span>ZebPay</span><span>Delta Exchange India</span> <span>BtcTurk</span><span>Paribu</span><span>Binance TR</span><span>CoinTR</span> <span>Indodax</span><span>Tokocrypto</span><span>Coins (PH/TH)</span><span>Bitkub</span> <span>Mercado Bitcoin</span><span>Bitso</span><span>Bitybank</span><span>Yellow Card</span> <span>VALR</span><span>Luno</span><span>NDAX</span><span>Coinsquare (Canada)</span> <span>CoinSpot</span><span>Independent Reserve</span><span>Bitcoin.com.au</span><span>Swyftx</span> <span>WhiteBIT TR</span><span>WhiteBIT GE</span><span>GOPAX</span><span>Coinhako</span> <span>Pintu</span><span>BtcTurk Hisse</span><span>Newton (Canada)</span><span>Shakepay (Canada)</span> <span>CoinJar</span><span>Bitbns</span><span>Bitbns Pay</span> <span>Robinhood</span><span>Webull</span><span>eToro</span></div>
-<div class="app-category">กระเป๋าเงิน</div>
-<div class="app-list"><span>MetaMask</span><span>Trust Wallet</span><span>Phantom</span><span>OKX Wallet</span> <span>Base (Coinbase Wallet)</span><span>Rainbow</span><span>Exodus</span><span>Ledger Live</span> <span>Trezor Suite</span><span>Tangem</span><span>SafePal</span><span>imToken</span> <span>TokenPocket</span><span>Zerion</span><span>Safe{Wallet}</span><span>Coin Wallet (Coin.Space)</span> <span>FoxWallet</span><span>Leather</span></div>
-</div>
-</div>
-</div>
 <!-- Checkout Overlay -->
 <script defer="" src="js/lang-widget.js"></script>
 <footer id="wisesignal-legal-footer" style="margin-top: 4rem; padding: 3rem 5% 2.5rem; color: rgba(148,163,184,0.90); font-size: 0.82rem; line-height: 1.7; text-align: center;">

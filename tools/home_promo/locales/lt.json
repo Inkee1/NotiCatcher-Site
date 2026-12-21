@@ -85,7 +85,7 @@
           "after": ": gautas 3 200,00 € atlyginimas"
         }
       ],
-      "note": "Neribotiems signalams iš finansinių programėlių ir Telegram reikia Pro plano. Skambučių signalai veikia, kai NotiCatcher nustatote kaip skambintojo atpažinimo ir šlamšto blokavimo programėlę."
+      "note": "Skambučių signalai veiks, kai NotiCatcher nustatysite kaip skambintojo atpažinimo ir šlamšto blokavimo programėlę."
     },
     "steps": {
       "title": "Tiek ir tereikia",
@@ -100,7 +100,7 @@
     },
     "cta": {
       "title": "Nepraleiskite kitos svarbios žinutės",
-      "body": "Išbandykite visas funkcijas nemokamai 7 dienas. Mokėjimo būdo nurodyti nereikia.",
+      "body": "Pirmieji 5 signalai nemokami. Mokėjimo būdo nurodyti nereikia.",
       "privacy": "Pranešimų turinys lyginamas su jūsų raktažodžiais pačiame įrenginyje ir nesiunčiamas į mūsų serverius.",
       "play": "Atsisiųsti iš Google Play",
       "plans": "Peržiūrėti planus"
